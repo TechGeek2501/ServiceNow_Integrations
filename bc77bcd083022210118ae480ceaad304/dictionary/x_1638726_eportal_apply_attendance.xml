@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="8f102c4f83c6e210118ae480ceaad36c" label="Apply Attendance" max_length="40" name="x_1638726_eportal_apply_attendance" type="collection">
+        <element label="Employee Name" max_length="32" name="employee_name" reference="sys_user" type="reference"/>
+        <element label="From" mandatory="true" max_length="40" name="from" type="glide_date"/>
+        <element label="Leaves Available" max_length="40" name="leaves_available" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="To" mandatory="true" max_length="40" name="to" type="glide_date"/>
+        <element choice="1" label="Status" max_length="40" name="status" read_only="true" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Submitted" sequence="1" value="submitted"/>
+                <element inactive_on_update="false" label="Draft" sequence="0" value="draft"/>
+                <element inactive_on_update="false" label="Approved" sequence="2" value="approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="3" value="rejected"/>
+            </choice>
+        </element>
+        <element choice="1" label="Leave Category" max_length="40" name="leave_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Comp-Off" sequence="2" value="comp_off"/>
+                <element inactive_on_update="false" label="On Duty travel" sequence="6" value="on_duty_travel"/>
+                <element inactive_on_update="false" label="Sick Leave" sequence="3" value="sick_leave"/>
+                <element inactive_on_update="false" label="General Leave" sequence="4" value="general_leave"/>
+                <element inactive_on_update="false" label="Work From Office" sequence="1" value="work_from_office"/>
+                <element inactive_on_update="false" label="Work From Home" sequence="0" value="work_from_home"/>
+                <element inactive_on_update="false" label="Maternity Leave" sequence="5" value="maternity_leave"/>
+            </choice>
+        </element>
+        <element label="Upload Medical Docs" max_length="40" name="upload_medical_docs" type="boolean"/>
+        <element label="Reason" mandatory="true" max_length="40" name="reason" type="string"/>
+        <index name="index">
+            <element name="employee_name"/>
+        </index>
+    </element>
+</database>

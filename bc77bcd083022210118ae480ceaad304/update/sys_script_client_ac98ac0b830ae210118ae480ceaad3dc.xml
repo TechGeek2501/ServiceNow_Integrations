@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>It won't allow user to select the date range before the "FROM" date field in "TO" date field. Once date is selected in FROM field.</description>
+        <field>from</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Validate FROM Date</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '')
+        return;
+
+
+    var fromDateStr = g_form.getValue('to'); // DD-MM-YYYY
+    var toDateStr = newValue; // DD-MM-YYYY
+
+    function convertToStandard(dateStr) {
+        var parts = dateStr.split("-");
+        return parts[2] + "-" + parts[1] + "-" + parts[0];
+    }
+
+    var fromDate = new Date(convertToStandard(fromDateStr));
+    var toDate = new Date(convertToStandard(toDateStr));
+
+    if (toDate > fromDate) {
+        g_form.clearValue('from');
+        g_form.showFieldMsg('from', 'From Date cannot be after To Date', 'error');
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-14 17:36:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ac98ac0b830ae210118ae480ceaad3dc</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name>Validate FROM Date</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name>sys_script_client_ac98ac0b830ae210118ae480ceaad3dc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-15 16:35:28</sys_updated_on>
+        <table>x_1638726_eportal_apply_attendance</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

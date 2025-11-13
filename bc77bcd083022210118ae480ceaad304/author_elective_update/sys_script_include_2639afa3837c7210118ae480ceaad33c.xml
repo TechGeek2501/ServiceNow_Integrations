@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="DELETE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1638726_eportal.BalanceLeaves</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description>fetch balance leave and return to form on applying leaves on atttendance form.&#13;
+</description>
+        <mobile_callable>false</mobile_callable>
+        <name>BalanceLeaves</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var BalanceLeaves = Class.create();
+BalanceLeaves.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+    GetLeaves: function() {
+        var empID = this.getParameter('sysparm_employee');
+		var balance ='';
+        var lb = new GlideRecord('x_1638726_eportal_leaves_allocation');
+        lb.addQuery('employee_name', empID);
+        lb.query();
+        if (lb.next()) {
+            balance = lb.getValue('sl_balance');
+        } else {
+            balance = 'no record found';
+        }
+        return balance;
+    },
+    type: 'BalanceLeaves'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-31 14:16:25</sys_created_on>
+        <sys_id>2639afa3837c7210118ae480ceaad33c</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_name>BalanceLeaves</sys_name>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name>sys_script_include_2639afa3837c7210118ae480ceaad33c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-31 19:04:43</sys_updated_on>
+    </sys_script_include>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</application>
+        <file_path/>
+        <instance_id>568f29891bea315852a243f4bd4bcb97</instance_id>
+        <instance_name>dev211618</instance_name>
+        <name>sys_script_include_2639afa3837c7210118ae480ceaad33c</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_include"&gt;&lt;sys_script_include action="INSERT_OR_UPDATE"&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;active&gt;true&lt;/active&gt;&lt;api_name&gt;x_1638726_eportal.BalanceLeaves&lt;/api_name&gt;&lt;caller_access/&gt;&lt;client_callable&gt;true&lt;/client_callable&gt;&lt;description&gt;fetch balance leave and return to form on applying leaves on atttendance form.&amp;#13;
+&lt;/description&gt;&lt;mobile_callable&gt;false&lt;/mobile_callable&gt;&lt;name&gt;BalanceLeaves&lt;/name&gt;&lt;sandbox_callable&gt;false&lt;/sandbox_callable&gt;&lt;script&gt;&lt;![CDATA[var BalanceLeaves = Class.create();
+BalanceLeaves.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+    GetLeaves: function() {
+        var empID = this.getParameter('sysparm_employee');
+		var balance ='';
+        var lb = new GlideRecord('x_1638726_eportal_leaves_allocation');
+        lb.addQuery('employee_name', empID);
+        lb.query();
+        if (lb.next()) {
+            balance = lb.getValue('sl_balance');
+        } else {
+            balance = 'no record found';
+        }
+        return balance;
+    },
+    type: 'BalanceLeaves'
+});]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_include&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-31 14:16:25&lt;/sys_created_on&gt;&lt;sys_id&gt;2639afa3837c7210118ae480ceaad33c&lt;/sys_id&gt;&lt;sys_mod_count&gt;16&lt;/sys_mod_count&gt;&lt;sys_name&gt;BalanceLeaves&lt;/sys_name&gt;&lt;sys_package display_value="Employee Portal" source="x_1638726_eportal"&gt;bc77bcd083022210118ae480ceaad304&lt;/sys_package&gt;&lt;sys_policy&gt;read&lt;/sys_policy&gt;&lt;sys_scope display_value="Employee Portal"&gt;bc77bcd083022210118ae480ceaad304&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_include_2639afa3837c7210118ae480ceaad33c&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-31 19:04:43&lt;/sys_updated_on&gt;&lt;/sys_script_include&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>600238673</payload_hash>
+        <record_name>BalanceLeaves</record_name>
+        <reverted_from/>
+        <source>f477bcd083022210118ae480ceaad309</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-31 19:04:43</sys_created_on>
+        <sys_id>7722707383f0b210118ae480ceaad316</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a3ba866b50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-31 19:04:43</sys_updated_on>
+        <type>Script Include</type>
+        <update_guid>3f227073c2f0b2101fb91671b502a715</update_guid>
+        <update_guid_history>3f227073c2f0b2101fb91671b502a715:600238673,51cee83f20b0b210d827edd80fbe3b46:1091101176,e52e2c3f32b0b21015ff2326012d02b8:-1779658236,3adc28fb4bb0b210a018d81491bd94d5:1245465221,0bbca4fb81b0b2103300ef2f95733042:765014807,746cacbba5b0b210393e2bbc5d7b88b9:-192724085,39ea607ba8b0b2107525596e85788d86:-1343917449,f79a683b90b0b210f6e8b70fc75bac53:-1854653250,876a24f7c3b0b2109c538b14a4d809d8:-1165383855,41c0a43f6070b21040c867e31de04abe:322736643,96f104f378fc72106f23f18cda29a6b1:-128984406,c2cc732ff1bc7210235dfaa8a922f0a7:717222330,70fb37eb9abc7210e6d9f97c6f7002ba:2012932447,c14bbbeb41bc72104887e4f0aa2d92e3:934199251,900bbb6b55bc721007c0ee7712f40f41:2012932447,56ea7f6bb2bc72100b545ca500564d39:-2064596504,493073eb137c721048b1a8c811cdc6df:-964180536</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-03 06:46:29</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_include">sys_script_include</sys_db_object>
+        <sys_id>a0ea3b2ababf4fa29d8196e2ef741359</sys_id>
+        <sys_metadata>2639afa3837c7210118ae480ceaad33c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>BalanceLeaves</sys_name>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_parent/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_scope_delete display_value="">e0aa93698d4e40d487d1f4feca918f44</sys_scope_delete>
+        <sys_update_name>sys_script_include_2639afa3837c7210118ae480ceaad33c</sys_update_name>
+        <sys_update_version display_value="sys_script_include_2639afa3837c7210118ae480ceaad33c">7722707383f0b210118ae480ceaad316</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-03 06:46:29</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

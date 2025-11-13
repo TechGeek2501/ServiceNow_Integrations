@@ -1,0 +1,1773 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=12327517000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Approval workflow for Approving or rejecting attendance</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>attendance_request_flow</internal_name>
+        <label_cache>[{"name":"Created_1.current.employee_name.first_name","label":"Trigger - Record Created➛Apply Attendance Record➛Employee Name➛First name","reference":"","reference_display":"First name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"first_name","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null],"af75f93c-12b7-4ba4-bb4f-0850e8d6ada1":[null]}},{"name":"b2075c67-ec84-4bc1-8173-11313878c5b3.email.mailbox.sys_scope.template","label":"1 - Send Email➛email➛Mailbox➛Application➛Template","reference":"","reference_display":"Template","type":"choice","base_type":"choice","parent_table_name":"sys_scope","column_name":"template","choices":[{"label":"-- None --","used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"ESA","reference":false,"image":"","rawLabel":"ESA","selected":false,"missing":false,"value":"esa","parameters":{"name":"sys_scope","dependent_values":[""]}},{"used":false,"label":"Service","reference":false,"image":"","rawLabel":"Service","selected":false,"missing":false,"value":"service","parameters":{"name":"sys_scope","dependent_values":[""]}}],"usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"{{static.649326e8838a6210118ae480ceaad3be}}","label":"Uday ","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"83ceaa8e-053e-4b8e-8d3b-f2f341742dce":["approval_conditions"]}},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Apply Attendance Record","reference":"x_1638726_eportal_apply_attendance","reference_display":"Apply Attendance","type":"reference","base_type":"reference","usedInstances":{"5332c42d-daeb-485a-a8b8-172bb713baa8":["record"]},"attributes":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛Apply Attendance Record","reference":"x_1638726_eportal_apply_attendance","reference_display":"Apply Attendance","type":"reference","base_type":"reference","usedInstances":{"f79ef0bf-748a-428d-a962-050273fe05a4":["record"],"6af56f29-e685-48fa-ae92-9f161873a4d6":["record"],"6149ec58-5d5b-42c6-b07a-a51805f15728":["record"],"987877df-bd49-4b35-896c-8e1e82200f1f":["record"],"83ceaa8e-053e-4b8e-8d3b-f2f341742dce":["record"],"5155c772-98bb-4db3-8127-c6aa9fcc91ce":["record"],"f11395b7-2a60-43a6-b6c5-de0580917a1d":["record"],"8899327e-6dc6-48f9-96a8-08ef73a01bd3":["record"]},"attributes":{}},{"name":"Created_1.current.employee_name","label":"Trigger - Record Created➛Apply Attendance Record➛Employee Name","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"employee_name","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":["ah_to"],"af75f93c-12b7-4ba4-bb4f-0850e8d6ada1":["ah_to"],"02c94dd9-2e8b-44b4-9d3b-82cd0588074a":["empsysid"],"e7ed59af-bd3d-4939-90ab-835ed10a6943":["empsysid"]}},{"name":"Created_1.current.employee_name.manager","label":"Trigger - Record Created➛Apply Attendance Record➛Employee Name➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"f79ef0bf-748a-428d-a962-050273fe05a4":["approval_conditions"],"83ceaa8e-053e-4b8e-8d3b-f2f341742dce":["approval_conditions"],"b2075c67-ec84-4bc1-8173-11313878c5b3":["ah_to"]}},{"name":"Created_1.current.status","label":"Trigger - Record Created➛Apply Attendance Record➛Status","reference":"","reference_display":"Status","type":"choice","base_type":"choice","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"status","choices":[{"label":"-- None --","used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"Draft","reference":false,"image":"","rawLabel":"Draft","selected":false,"missing":false,"value":"draft","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Submitted","reference":false,"image":"","rawLabel":"Submitted","selected":false,"missing":false,"value":"submitted","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Approved","reference":false,"image":"","rawLabel":"Approved","selected":false,"missing":false,"value":"approved","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Rejected","reference":false,"image":"","rawLabel":"Rejected","selected":false,"missing":false,"value":"rejected","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}}],"usedInstances":{"4444fcec-bc83-4753-a6eb-f77ba4a14ced":["condition"],"0954bba1-a6b3-45e1-9856-fff33f109c21":["condition"],"02c94dd9-2e8b-44b4-9d3b-82cd0588074a":["status"],"e7ed59af-bd3d-4939-90ab-835ed10a6943":["status"]}},{"name":"6af56f29-e685-48fa-ae92-9f161873a4d6.record.employee_name","label":"4 - Update Record➛Apply Attendance Record➛Employee Name","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"employee_name","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"6af56f29-e685-48fa-ae92-9f161873a4d6.record.from","label":"4 - Update Record➛Apply Attendance Record➛From","reference":"","reference_display":"From","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"from","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"6af56f29-e685-48fa-ae92-9f161873a4d6.record.to","label":"4 - Update Record➛Apply Attendance Record➛To","reference":"","reference_display":"To","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"to","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"6af56f29-e685-48fa-ae92-9f161873a4d6.record.status","label":"4 - Update Record➛Apply Attendance Record➛Status","reference":"","reference_display":"Status","type":"choice","base_type":"choice","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"status","choices":[{"label":"-- None --","used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"Draft","reference":false,"image":"","rawLabel":"Draft","selected":false,"missing":false,"value":"draft","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Submitted","reference":false,"image":"","rawLabel":"Submitted","selected":false,"missing":false,"value":"submitted","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Approved","reference":false,"image":"","rawLabel":"Approved","selected":false,"missing":false,"value":"approved","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Rejected","reference":false,"image":"","rawLabel":"Rejected","selected":false,"missing":false,"value":"rejected","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}}],"usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"6af56f29-e685-48fa-ae92-9f161873a4d6.record.reason","label":"4 - Update Record➛Apply Attendance Record➛Reason","reference":"","reference_display":"Reason","type":"string","base_type":"string","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"reason","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"6af56f29-e685-48fa-ae92-9f161873a4d6.record.leave_category","label":"4 - Update Record➛Apply Attendance Record➛Leave Category","reference":"","reference_display":"Leave Category","type":"choice","base_type":"choice","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"leave_category","choices":[{"label":"-- None --","used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"Work From Home","reference":false,"image":"","rawLabel":"Work From Home","selected":false,"missing":false,"value":"work_from_home","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Work From Office","reference":false,"image":"","rawLabel":"Work From Office","selected":false,"missing":false,"value":"work_from_office","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Comp-Off","reference":false,"image":"","rawLabel":"Comp-Off","selected":false,"missing":false,"value":"comp_off","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Sick Leave","reference":false,"image":"","rawLabel":"Sick Leave","selected":false,"missing":false,"value":"sick_leave","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"General Leave","reference":false,"image":"","rawLabel":"General Leave","selected":false,"missing":false,"value":"general_leave","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Maternity Leave","reference":false,"image":"","rawLabel":"Maternity Leave","selected":false,"missing":false,"value":"maternity_leave","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"On Duty travel","reference":false,"image":"","rawLabel":"On Duty travel","selected":false,"missing":false,"value":"on_duty_travel","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}}],"usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"6149ec58-5d5b-42c6-b07a-a51805f15728.record.employee_name","label":"8 - Update Record➛Apply Attendance Record➛Employee Name","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"employee_name","usedInstances":{"af75f93c-12b7-4ba4-bb4f-0850e8d6ada1":[null]}},{"name":"Created_1.current.from","label":"Trigger - Record Created➛Apply Attendance Record➛From","reference":"","reference_display":"From","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"from","usedInstances":{"02c94dd9-2e8b-44b4-9d3b-82cd0588074a":["fromdate"],"e7ed59af-bd3d-4939-90ab-835ed10a6943":["fromdate"]}},{"name":"Created_1.current.to","label":"Trigger - Record Created➛Apply Attendance Record➛To","reference":"","reference_display":"To","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"to","usedInstances":{"02c94dd9-2e8b-44b4-9d3b-82cd0588074a":["todate"],"e7ed59af-bd3d-4939-90ab-835ed10a6943":["todate"]}},{"name":"Created_1.current.leave_category","label":"Trigger - Record Created➛Apply Attendance Record➛Leave Category","reference":"","reference_display":"Leave Category","type":"choice","base_type":"choice","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"leave_category","choices":[{"label":"-- None --","used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"Work From Home","reference":false,"image":"","rawLabel":"Work From Home","selected":false,"missing":false,"value":"work_from_home","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Work From Office","reference":false,"image":"","rawLabel":"Work From Office","selected":false,"missing":false,"value":"work_from_office","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Comp-Off","reference":false,"image":"","rawLabel":"Comp-Off","selected":false,"missing":false,"value":"comp_off","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Sick Leave","reference":false,"image":"","rawLabel":"Sick Leave","selected":false,"missing":false,"value":"sick_leave","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"General Leave","reference":false,"image":"","rawLabel":"General Leave","selected":false,"missing":false,"value":"general_leave","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Maternity Leave","reference":false,"image":"","rawLabel":"Maternity Leave","selected":false,"missing":false,"value":"maternity_leave","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"On Duty travel","reference":false,"image":"","rawLabel":"On Duty travel","selected":false,"missing":false,"value":"on_duty_travel","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}}],"usedInstances":{"02c94dd9-2e8b-44b4-9d3b-82cd0588074a":["leavecategory"],"e7ed59af-bd3d-4939-90ab-835ed10a6943":["leavecategory"]}},{"name":"02c94dd9-2e8b-44b4-9d3b-82cd0588074a.numofleaves","label":"5 - Calculate Leaves➛NumOfLeaves","type":"integer","base_type":"integer","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"b5e639ee-c9fe-4da5-ba8e-a574744db711"}}]</label_cache>
+        <master_snapshot>0828b51b83826610118ae480ceaad348</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Attendance Request Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>aa5a85498385b210118ae480ceaad3cb</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 17:45:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>25a47dd383826610118ae480ceaad36f</sys_id>
+        <sys_mod_count>42</sys_mod_count>
+        <sys_name>Attendance Request Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name>sys_hub_flow_25a47dd383826610118ae480ceaad36f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:07</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=25a47dd383826610118ae480ceaad36f"/>
+    <sys_variable_value action="delete_multiple" query="document_key=25a47dd383826610118ae480ceaad36f"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1638726_eportal_apply_attendance">status=submitted<item display_value="Submitted" endquery="false" field="status" goto="false" newquery="false" operator="=" or="false" value="submitted"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:02:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>aa5a85498385b210118ae480ceaad3cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:02:41</sys_updated_on>
+        <table>x_1638726_eportal_apply_attendance</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>25a47dd383826610118ae480ceaad36f</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-05 09:04:07</sys_created_on>
+        <sys_id>0fa8d0998385f210118ae480ceaad3fc</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:07</sys_updated_on>
+        <trigger display_value="">aa5a85498385b210118ae480ceaad3cb</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=25a47dd383826610118ae480ceaad36f^sys_idNOT IN0fa8d0998385f210118ae480ceaad3fc"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=25a47dd383826610118ae480ceaad36f"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=25a47dd383826610118ae480ceaad36f^sys_idNOT INa9a47dd383826610118ae480ceaad371"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>25a47dd383826610118ae480ceaad36f</id>
+        <name>Attendance Request Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 17:45:29</sys_created_on>
+        <sys_id>a9a47dd383826610118ae480ceaad371</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-15 17:45:29</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=a9a47dd383826610118ae480ceaad371"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=25a47dd383826610118ae480ceaad36f^sys_idNOT IN3118751b83826610118ae480ceaad345,f918f9d783826610118ae480ceaad346"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</model>
+        <model_id>25a47dd383826610118ae480ceaad36f</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_25a47dd383826610118ae480ceaad36f</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 18:00:31</sys_created_on>
+        <sys_id>3118751b83826610118ae480ceaad345</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-15 18:00:31</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3118751b83826610118ae480ceaad345"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</model>
+        <model_id>25a47dd383826610118ae480ceaad36f</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_25a47dd383826610118ae480ceaad36f</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 18:00:30</sys_created_on>
+        <sys_id>f918f9d783826610118ae480ceaad346</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-15 18:00:30</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f918f9d783826610118ae480ceaad346"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=25a47dd383826610118ae480ceaad36f"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=25a47dd383826610118ae480ceaad36f"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=25a47dd383826610118ae480ceaad36f^sys_idNOT IN6ec1d8cd8341b210118ae480ceaad3d4"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 13:55:34</sys_created_on>
+        <sys_id>6ec1d8cd8341b210118ae480ceaad3d4</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:02:34</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeACuviat2ySRQNsN4DjbR+ygUBJpE2UJl2RUuIu8u8d6mZZkh07VrbOSwCRNOfw8MyZYR5+mAz5mJkX5gz5DJs9k3KFI47YbL3CMKz0sMfRUs8tEQ+REtHavFBRjHsmicRyhpcrhhQsJohJGBRRiCPzwu6ZCWIxvl/L2xB2gt+n2+R7mvk0fD979tAdj5yhh1ciUoh5aLViaw8phSEgD/TikEoIs/4z/82lXmFcVlcEC8rCCHPz4uGxZ65QBNGURvKjNkU1nIAEaOJgK3Bt13Esyxn3bX/o+rYTughbFmxYp6YGX7UwtDk7ftbQcFjS0iAvwii842xdrlgA9xlRS/Qs6b+w+9jS6wgG7AHO5spPL6ckGw4Wggb4bqWo4NlIhjObFCxe8q8Zfk0mJihmqiATRmIJ++GVhqxB5IjI/UI8TYuAnylPT5dPMhEgVn7BZUXUjxWWmnBCGVDvZdxIEUcp+unN1d302vvrcnb1+83Um97cz6a3V7Oba/MlPZf3T6x3zBDmWLzsOC+lAj5TzPQF8njpA5qeKYOIrtRloGhSiPCltxH2leAhTVlpiDsopuS2uIvT71O3Ze3Ud1CJWGhcKqRi+T22LDeUsb+koNzwaNEOhwiFGO0QrU8qoq0euwWXamGgerR98s1HDtFv37L+JwXnBvVWAS9FiNn1ZjsTJudzkDTlq1hptp4QV9JTwkNh6FV41EsB02uKzs7WlPXrgo5iDlt45Q01ZZ0SWTL6hUo4wAMkZcFWuiXMky/5ltOYGwKuEv4YQRwBWcoobI7cLtE855jcY4YDVZEF+SarX39QKSmfV1CXQVNWGjHLcCAvozhSFlueGPyxy5xukp7UyKwVqKNz27YJ8TFxrJHObNtyfWJbI2uASOhaVuBUcrsJZidKVZPEu+T4cRkuUzGyA6RXpzgHb1Wz4SAZJdsaLEjQEsmN5KobaHZH0BwNrWaI7lGOWMoyG77eVue+o3XcCqAw0Q1aeKgx6gUHOCBh4gnM+A3u56Pg73kkYh7W7UjvaVBubFYYv+T8/dqhExIR4f0AtleckwduaC+Ei/i6A/dzie1PcB9bYHou+J0/mEz8ADmEjIYj7Ng199vAaMX2IVzvFbUlbXLd5YCtwkna9HaE950AsOGDRwM83QFzYbb6Xzb3MZzuaYG5B1Ajj2kvaxjenNEQF3PdZnsjdLLJ71MznownwcAejYIRvGMg40kf+8juOwM0GQ3d8aCW8Q0o+2CqFmZ+yutGrmUKZIcbfMumzuut/p6ylVgpXY6Or9Ic+tj0NygLUqmU+lqM1FREZHwV/LfbzTrjHkMBTJ+4XZXrQ1DoizXeF4Yv1KLRL0DoTzC+FVr3mTtYObsnVU0kyfZZT35S4f54MCFuu8WQSZvFbMDshnn27cWBGZLszLW2PuNQwSetebOzMXiDhGsyqXYMe1qarkixOyfFeT9S3JPbqCIXd74j3wL2A5WwtK84pY7pmNgTpGre18KACQOCGJQY+f8WcWj4a0MtMFDKoF+GgIaOfqprV6tIE0qp4J8LJOvAG9UMho28gTq/QlWTQrcvYByO0GDg7uiHJ/UXcBugV/Cefdk6OiuStiTbW7uO27e+Z2v1qkh2WxEH1qVOT91enE47dWt5eu3Upxeefe/3FhRnWlIe/wOFbQETZB8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=25a47dd383826610118ae480ceaad36f^sys_idNOT IN0008608d83c1b210118ae480ceaad3d3,097a24418305b210118ae480ceaad303,26c1d8cd8341b210118ae480ceaad3dc,6ac1d8cd8341b210118ae480ceaad3da,a6c1d8cd8341b210118ae480ceaad3d8,e2c1d8cd8341b210118ae480ceaad3d7,e9c2d4918385f210118ae480ceaad301,edc2d4918385f210118ae480ceaad306"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>4444fcec-bc83-4753-a6eb-f77ba4a14ced</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 15:32:37</sys_created_on>
+        <sys_id>0008608d83c1b210118ae480ceaad3d3</sys_id>
+        <sys_mod_count>19</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:47</sys_updated_on>
+        <ui_id>8d15faba-731f-4ca9-8a4a-0c8b486ee7e8</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>0954bba1-a6b3-45e1-9856-fff33f109c21</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 15:43:20</sys_created_on>
+        <sys_id>097a24418305b210118ae480ceaad303</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:47</sys_updated_on>
+        <ui_id>af75f93c-12b7-4ba4-bb4f-0850e8d6ada1</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>0954bba1-a6b3-45e1-9856-fff33f109c21</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 13:55:35</sys_created_on>
+        <sys_id>26c1d8cd8341b210118ae480ceaad3dc</sys_id>
+        <sys_mod_count>21</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:47</sys_updated_on>
+        <ui_id>6149ec58-5d5b-42c6-b07a-a51805f15728</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K8jPCCWEMsobAiFN6lqpnXjpquhiX8CT8zHboTDEf9914kAEXUelvqDx5vvhnHNyDnneMSnYkPVQBOFt2OdRGEXdIOgOeuG8H83DrogAMWRtlkKCNKmRZ1rQeQ2qcIXdbqwRLIo47PBCa0ztfk99IU2uYDvzY1ThK6kE9dnw+aXNctB0o0XNhruT1qWQFMxR0ehjjekUo93m7iwyXiSEK5Z18c5vTnyn9XVCHVpycMKgzXBjMRVIQBagDLZZAqkAm+ktG1pdUIFIi4dUbQ8TK5naimgCGyN/05N7gZtbIDHjXoTDMfYCVeXFBCw80c3cFvqgVyY5mkoTgQsolB03a9XAQ25lllYrFuaq3s5UkaT3lSLscEHjfRSGQGDueDrkFa3F0yp7faxBTmVaSuIpqoyDOpzAWi3nhXVwdgwVlhonkOcyXca5ztayXCYoSWep6NBZqOyVnmnkMu0Ad7g7pCp0plSflOUZaOlIfKNraHnfZmZrxgqMOVIhDeNfhUNSEfMU4lKFUoK4dIJb5lrmdkSPWqMHvm97089v3nMYvz0aqnHn0fibOOxHgy/dfox5pi2omCCrbUyyEB5wb/wsBSM30Ro1Jz6Wigsw16n4XnrhbQ4+GGe1u+Zu675q+FjcfFosBtcUC0/j6nPxrzQE3Xf/bxtOKgNgGkkwFmxhfhRBEJFdfyKnr8G59/8y9TH/X4Cy9v9UohLmDdi1+TEheBbjisZJAHyzNfPNw7fh01IQ9oPyd0VZ+G8+ES9/AFvzZ2sZCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>4444fcec-bc83-4753-a6eb-f77ba4a14ced</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 13:55:34</sys_created_on>
+        <sys_id>6ac1d8cd8341b210118ae480ceaad3da</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:47</sys_updated_on>
+        <ui_id>6af56f29-e685-48fa-ae92-9f161873a4d6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBT8K8hnFCWEspQbAiGt1G2ldsWlW0WP+AUsOR9rOxQW8d/3OXEggrZLpV7QcvP7cGYmM+R5xwRnI9ZH7ge3wSAOgzDs+X5v2A8Wg3AR9HgIiAHrsgxSpEmFca44ndcgS1vY7SYKwSCPAi8ulcLM7PfU50IXErZzN0aVeCUkpz4bPb90WQGKbjSo2Gh30roUkoQFShp9bDCdYjTbwp55Hpcp4YpEU7xzm1PX6XyfUoeWLJzA7zLcGMw4EpAEpMYuSyHjYHK1ZSOjSioQaf6Qye1hYiUyUxNNYaPFH3py37dzCRKz2IlwOEZOoLqcTMHAE90cm1Id9MpFjLrWhGMCpTSTdq0eeCiMyLN6xcBCNtu5LNPsvlaEHS5ovY9SEwgsLE+LvKaVPK3y18cG5ExklSSOosxjkIcTGKPEojQWzo6hxErjFIpCZMuoUPlaVMsEJfWWkg5eIvNXeqYWy8yD2OL2SFXwZlSfVuU5KGFJ/KBraHnfZXqrJxK0PlIhDaPfpUVSE3MUokqFSoKocoJdjpUozJgetUYHfN91pl/cfOSw+PZoqNadR+NvomAQDr/1BhEWuTIgI4IstxHJQnjAvvGzFIztRGfcnvhcKi7A3KTiZ+WFtzm4YJzV7tq7nfu64WJx82WxGF5TLByNq8/Fv9Lg9z78v205qQqAbiVBGzCl/lX6fsgJHhFEfu79d6Y+5/8LUDb+nwmUXL8BuzE/pgTPYFTTOAmAa3bmrnn4NnxZCoKBX/2uKAv/zSfi5S9r3dfJGQkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 13:55:34</sys_created_on>
+        <sys_id>a6c1d8cd8341b210118ae480ceaad3d8</sys_id>
+        <sys_mod_count>21</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:47</sys_updated_on>
+        <ui_id>83ceaa8e-053e-4b8e-8d3b-f2f341742dce</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXW/iOBT9K8jPlE0IhMAbKqo0q/mQ2s68lCoyzg31yCSZ2OmURfz3uY6djwHK0F3modt5QfL1vc65J+fYMXcbwiMyIaMg7sN43HcWruN4jhMMmRN4sPBG/sijzCFdktAVYGYOLM0jHD9SUejAZnOZA1UQhW6PFXkOidpucT7iMhN0/cWmYYQ9cBHhPJnc3XdJRnNcUUFOJpudqVMhCboAganXFaZdjGqd6XGUsmKFuEJeBd/bypmd6byb4QwWaThOl8CTgiQCxBFTIaFLVjSJqErzNZmovMAA9hx9SsS6znjgiTJ9ruiT5P/gg72+zosBG2OWg3oYWn5MOJ5RRW9wZaaKvKYr5QykoSSCmBZCXbZjJuFTpniamBJFF6KqTkWxSj4aQki9QOt1FBJBQKb71MhNW/HNQ/r9ugJ5xZOSEduiSBkV9YgqlfNFoTScDQEBJcUrmmU8WYZZnj7yshihrHpLgYNeLNLv+EzJl0mPMo27h6zS3hXGZ2X4C825buIDLoPF2y6Ra3kpqJRNK8hh+K3QSExjtoWwZMFQoOtYzjM1xac8gsW87Vq5L9hRbbFGSma5Ru1Poet7wajvh5CluaIiRKBiHSIZiILq97wn/anO6EzbGS+zwglwKyvcWrw78K0RymFYzv3sg7Ks89FMWBu4x21gI40PjIAO2CBwXpENbFuv3ge/sgAMfG+IP6PYc9y+6wTgBwEbO5QFvj8ceI2GEAH2gErHVy1x7cYMZ9jlT4BRSXtqcXSuKxzPArRyl/hikuWO1G+qoJV5/4Uyf367d/23JPSC3+6wbCJ7PP8eR+jHfU74twLeaR35/YU/doLoIoqdxcUg8IYXlIFzAb47hGHks6Hr/QYXOe6xnTkKDog05iDa309SUVXIfSvV8ZcZ6gREe4a6spCeg2rtVA4PnR5l/c7pcT5bBY7zmnz1lr6j2FGxQesQ+ZoWeXJA/Wc4Qk4AUSn+b4NiV/C74P6N3r0/ev//630wPCq11od3vYeyNIm4Rixbqjc7L8hr+ApMyWmy/nx34B7dg1Um0jWYT/YeyokuId9u7w/eMf7rii9z3QlU1NfzQoD8FTXWc823nC1q+675ArST1nuDc13YX5n13spdhR3VWjxutBUVSBBKvv3/1JwY2HMymZMkTWBOunOis0ItrjKMGQiunihjm812ayJFTu0CbmvYVEd0LctMyR4gQm2W0Z8iYWkGGz/H32MncFL5b1ZAZ2ZI2aepuipVOA0vfO/Mu7EJ5Up/3fL22Tc829k3+GO/c1yMwmob1Qcb7n5n9OT9D9TCSFczFgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 13:55:34</sys_created_on>
+        <sys_id>e2c1d8cd8341b210118ae480ceaad3d7</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:47</sys_updated_on>
+        <ui_id>b2075c67-ec84-4bc1-8173-11313878c5b3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XXU/jOBSG/4oVcdkNaUtbytWyIAQSM7MCdvZiGFWO4zRenDhrO3S6Vf/7HiduPlqmNENHC1quoP44fs/x+9jOl4XDAufEOQqOvaEfHuGR1+/1Pe+4Nx77/XHoHY/GXpcETsdJcExhpKRESPP7EfPMNMC/AVMpx/PPVQuJGA8kTZyTL187ToolTNZUOieLta5dV+fYpxyG3mE5pRrdrFSsq9Lz1PwOBMlimugJWzVe2wDntgddnUMPTDKqvI5Dv2maBBTkhJgr2nFinARYCzkvWyTFwaeEVw0RSzSEPFVKEIY1VUhHFNEYM45mTEcIo0KY65h43xT7B8T1eyZUSKEGxGhlCWEBKHJqzRNbUui+qrrDc6zxrZYZ0ZksKy0YoaqoZkBDnHF9Vm8rBnxKNRNJMUVjn69mC57FyceiiE4ZoLaTmQIxNDW1McnC4pB4eBuJ2c1K7AVL8iraqnBBMC9/hbcUSxJdMMrNVidZ7MPYjoO1lszPtJEJpuAwqlpnkks1a8FIymm+lTFOU5ZMJ6kUjyxfEOTH7pTDDzfkYgbzFZsmLiYmVxd2D7sX0H6eN3/GkpnEP0AYmLzsOGquzjhWqkof6j/5OzPqi2I05ZjZk9xwZjKRLNWnsNQjtckuO5am7nibn4Ojyre1mHslagcFFVHGDU8rsjRttF3X56KPRYdlqduSpcJRFqU74EcXiBfkIG3llfgce018voPN68ClhGBnXppc/Bzvg0nUpDCwzS1f/AeYeI4Ebzj0/aE/GPUrH45JGIz8cIhHpF/5bgbnp4yxfJjk52cNh+4mD/ZkaMfEDlpWTMCZy7OAoj9XorbptJD4QsAhlqwTAkoPL/LqloT0XnTbFNZEWiDYTD6HO6aUZBqrG0hHWCOmkILdctGdQMxmVZvRQXORoThTGoZp6GnA17i2jl4vd9YOtvX8Sa+8CTD3D+Bg+0WAK2PjaKJFDbvF4gwsqGkw6bokk9K4iMYpF3Na3AUueBZPqVwu0SahLWe3I3mHpMrbTWxmaIFVsJ/JdI3X21WjZbW/ndXi8tpAtXZZea8Xm7dChRHOWcxyQxQ87x+UYKunqNewESE1UB6EpJKpiD1QFXndX6fm9HUh300qtg1th8AOclcInJ1tam+DwNGPXVfvDLw5Brpbv8PpsOEjvwHBPr5Znl99Zenf1jzttzb14N3U/xNTD7bbijSMpDL/L0p0zdinqcmVojuK4/vM83ojhU41PGyw2fYN1z83vOVD53ntKyRuS+VPZdMGjeH7k+c/J2P/GOCtVgp7zfNUBPMaA8bIfZIio/kXzZJ5TKgUQvtQmIe8M7h37oth9JKhg4V93Lsm5LJTzD9MiwH3Sat4B4vmd0MeEkVY5d+/jAYoFBLBpkA1DGSH8BUOAIZSxCDE/Fma7+KDhRZLt1jZl0Xo32GoovCx+8joDIHFTcgcX4goqWHnBCb+cXO1fFEKN3SKZaA6zdUvb8pTooq8eaLYldoW9ycWDx3uq3xPl2cV/3sFaneG7mD88llR2H6DA3t6Rjrma2fn5d2H6+rkHL3wUTEcDPrD97Pzxa+KdBb0AinS1Oa255fF138BrHHJATYbAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Calculate Leaves">a942d8518385f210118ae480ceaad3a1</action_type>
+        <action_type_parent display_value="Calculate Leaves">dd2084198305f210118ae480ceaad345</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a942d8518385f210118ae480ceaad3a1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>4444fcec-bc83-4753-a6eb-f77ba4a14ced</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-05 08:38:21</sys_created_on>
+        <sys_id>e9c2d4918385f210118ae480ceaad301</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-11-05 10:18:25</sys_updated_on>
+        <ui_id>02c94dd9-2e8b-44b4-9d3b-82cd0588074a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XXW+bShCG/wvXXouFBZbcVUkrVeqH1JzTm6pCw+7gIC0fhSWtj5X/fgbzYTd1HVtKepHmxhLDzM47w/vI8GXj5Nq5cEItPC0DLn0ZZB53OZeAQroKAbSfus7CKaFAysyaqtBgkSK3YLo+tNlcNkghnfCl6poGS7vs0+7uKEnnbW1g/XnMpYi6yY2mJOfiy9eFU0NDB1tsnIvNvVunKjOQohmlXQ3SfhVr13UfWZlcY7IXezcWj4VVo3spfOHgD4ulRtKQgWlx4RRQUl3VrJ0L23QUoKH1x9Ks54ybvLTDjAX8aPP/qKFw+7wMaSg1zj9fJuNuhnBGCuCaTla2a+ZVVbnCdliHxgw6Yy/3Y0PCx9rmVTmUWEjNVF2Zrig/DKtw5gP2HkXXkgis+zl75eMY2fVN9f3TpPJNXm5XMt40lQIzX4G1TZ52ttezcbr8nwNbHqL39owGC+qZFFDXeblK6qa6zbd9SHax3B6wzEz1nfS1+apcgupnXNKZsHxD8att+DM0eT/wezqGivtm/5b5tw7f9t6J09DzfD9lPKIfoTmy2Bec+ToSPvfiNNCxc7dw2nV7aaBtd6uiZ5R86/pBh8WNK0qGLfclqslr+4pE3eK4jbvFBFN81LLBzp+2OgElWz0OSA+rmkCy1c8YzTLPg8h7gegZQKQwdYPYDxjnImQiRc5SJUPmBXEACgMBUj4BRHjcrvHOnVjU1JuKjmNEaaZaIyZ92SGiTis6D7oTppige13U1+v27dXBwUbwWjJKuboH3fUUHLHzHws76bp/JXjzln+Gbt7zH8FOp9rDUEqGAQATngQGOouZp8NYZi6kGt0nwM4LjhlWwc6dBuEWFfGy6m11nL1tbjIlnwrfgarz6DthmIm+ba/L3TS/GfIcDsULh8+AQ8UF92OJLPO0or8/7jIyUMhCoUIZxSLyODwBh3DcunsvZ60F27UPADgknQreXvZ5wJ2gegJuln1/jHMQC14QewaIhX6UBuhzFnEZMMG5ZhBGiikkz2gexhhkj4vY6DlaChUA7a5BRZY6+JX14HdVJGMQMXnejQ+84vE9z7+a+32a+v1eyTkchC8cPAMOQEuOgRJM6pC+tOLIZ6lAl0Eg0ygUPvelekQOvv4P66tV7v0TAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Calculate Leaves">a942d8518385f210118ae480ceaad3a1</action_type>
+        <action_type_parent display_value="Calculate Leaves">dd2084198305f210118ae480ceaad345</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a942d8518385f210118ae480ceaad3a1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>0954bba1-a6b3-45e1-9856-fff33f109c21</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-05 08:38:21</sys_created_on>
+        <sys_id>edc2d4918385f210118ae480ceaad306</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-11-05 10:18:25</sys_updated_on>
+        <ui_id>e7ed59af-bd3d-4939-90ab-835ed10a6943</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XXW+bShCG/wvXXouFBZbcVUkrVeqH1JzTm6pCw+7gIC0fhSWtj5X/fgbzYTd1HVtKepHmxhLDzM47w/vI8GXj5Nq5cEItPC0DLn0ZZB53OZeAQroKAbSfus7CKaFAysyaqtBgkSK3YLo+tNlcNkghnfCl6poGS7vs0+7uKEnnbW1g/XnMpYi6yY2mJOfiy9eFU0NDB1tsnIvNvVunKjOQohmlXQ3SfhVr13UfWZlcY7IXezcWj4VVo3spfOHgD4ulRtKQgWlx4RRQUl3VrJ0L23QUoKH1x9Ks54ybvLTDjAX8aPP/qKFw+7wMaSg1zj9fJuNuhnBGCuCaTla2a+ZVVbnCdliHxgw6Yy/3Y0PCx9rmVTmUWEjNVF2Zrig/DKtw5gP2HkXXkgis+zl75eMY2fVN9f3TpPJNXm5XMt40lQIzX4G1TZ52ttezcbr8nwNbHqL39owGC+qZFFDXeblK6qa6zbd9SHax3B6wzEz1nfS1+apcgupnXNKZsHxD8att+DM0eT/wezqGivtm/5b5tw7f9t6J09DzfD9lPKIfoTmy2Bec+ToSPvfiNNCxc7dw2nV7aaBtd6uiZ5R86/pBh8WNK0qGLfclqslr+4pE3eK4jbvFBFN81LLBzp+2OgElWz0OSA+rmkCy1c8YzTLPg8h7gegZQKQwdYPYDxjnImQiRc5SJUPmBXEACgMBUj4BRHjcrvHOnVjU1JuKjmNEaaZaIyZ92SGiTis6D7oTppige13U1+v27dXBwUbwWjJKuboH3fUUHLHzHws76bp/JXjzln+Gbt7zH8FOp9rDUEqGAQATngQGOouZp8NYZi6kGt0nwM4LjhlWwc6dBuEWFfGy6m11nL1tbjIlnwrfgarz6DthmIm+ba/L3TS/GfIcDsULh8+AQ8UF92OJLPO0or8/7jIyUMhCoUIZxSLyODwBh3DcunsvZ60F27UPADgknQreXvZ5wJ2gegJuln1/jHMQC14QewaIhX6UBuhzFnEZMMG5ZhBGiikkz2gexhhkj4vY6DlaChUA7a5BRZY6+JX14HdVJGMQMXnejQ+84vE9z7+a+32a+v1eyTkchC8cPAMOQEuOgRJM6pC+tOLIZ6lAl0Eg0ygUPvelekQOvv4P66tV7v0TAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=25a47dd383826610118ae480ceaad36f"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=25a47dd383826610118ae480ceaad36f^sys_idNOT IN2ac1d8cd8341b210118ae480ceaad3db,66c1d8cd8341b210118ae480ceaad3d9"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">22c1d8cd8341b210118ae480ceaad3db</block>
+        <comment/>
+        <connected_to>4444fcec-bc83-4753-a6eb-f77ba4a14ced</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 13:55:35</sys_created_on>
+        <sys_id>2ac1d8cd8341b210118ae480ceaad3db</sys_id>
+        <sys_mod_count>29</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:05</sys_updated_on>
+        <ui_id>0954bba1-a6b3-45e1-9856-fff33f109c21</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2UTW/UMBCG/wryOYryQSvYW1VUCQmo1Fa9QBVN7MmuwbGDP3a7RPvfGedju2q7ovTAiVv8jmfmnfGj9MwE3wXvbsyZc3Kp2eLrXcKkjhp990xDi2zBuNFCeml0NQgJW4MKMXCF35F7FCQJ6ToF29unEb6SSlicqndgqYZHyxb9o5DfdlgpqFFRgWtvpV5SuhR0ajJo8vc852VxWhZZVrx7m9enZZ0XogSEgu7Nieez2TefBiU5OkXsR7qbOxkroq08Sxjee9SC7C8aUA4T1oIW4I3d7hWLIC61ehBWUnsqx+Lleyd/Ue3i5CRebJBm5DgG98dqWtko85WRHC+7aHBUPNRqyuFGhVZ/GeeIy8YGgvLzskkJjuphF01HF5Ol5nplNldzwwuphwGnoDIc1P4EntZQB48uPgwqbKlQ1ULX0XKqzpq1HJLJS5suFR3SRpkNNY3kpMCj8ZR2BOkF6R8G+RasjFN8pjKUPNqswUleDZRROW9phN2wlupniIbGAadRqnEbdMFxKzt/Rn3WOLneJU8RPaCz78/pkQjCKk95sLQDnzoPPrjd7lvIspLQO8bvX+X+A8Lz5wh/hu3jWBd/wDo+xAupzrLsP9aHWEtXjXhOsw3NX031XUR47OBGbgRy6cjITdQ+zv/nGNgSAJIfShtjf8QRHrTdb9dT7NPpBQAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6ec1d8cd8341b210118ae480ceaad3d8</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 13:55:34</sys_created_on>
+        <sys_id>66c1d8cd8341b210118ae480ceaad3d9</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:04</sys_updated_on>
+        <ui_id>4444fcec-bc83-4753-a6eb-f77ba4a14ced</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8lYJnQdAjNhrfjBQBCrQN0AS5tIGwIlcxUYpkScqOa/jfu9TDMRIbfaDH3sRZ7u7McKAdM12wXfB3Zum9fNRs8eUhYVJHjL53TEOLbMG40UIGaXTVAwlbg+piYWmtM2sUBAnprYLt/esKX0klHI7TLTiaEdCxxe5FKWwtVgpqVDTgNjipH6ldCjo1GTT5Jc95WczLIsuKtxd5PS/rvBAlIJR0b2q8msi++dAjyVkVcR/hftpknIi08ixh+BRQC6K/aEB5TFgLWkAwbntAHIK40eoZWEkdaByLl5+8/EGzi9ksXmyQNHIciodjNVo2wHxlJMcbGwkOSIBajT3cqK7VnwYd0WxsoFNhMpuQztM8tJF0ZDFSam5XZvN5WngtdS9wLCrDQR1OEMiGugvo48OgwpYGVS1YS+ZU8TFl30xc2vRR0SFtlNnQ0picFHgknpJHkF4T/q6H78HJqOIjjaHmgWYNXvKqTxmNC44k7Htbqu9dJDQIHKVUgxt0wXMnbVjSnjWOrPfJ64gepXO3u6JHCiiqPOWdIw9C6gOEzu/3X7ssKwWcze8f9f6LhF/CrJnl2ex0wi/mpxJ+ItvnY138ItbxIX4z1VmW/Y/1caylr4Z4jtr65X+d6ocY4WGDH3IjkEtPRO4i9n76P8fClgIg+TG0Me5blPCM7X8C/sOM1OkFAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=25a47dd383826610118ae480ceaad36f^sys_idNOT IN0695114983c5b210118ae480ceaad322,27b41dc583c5b210118ae480ceaad393,39e2154583c5b210118ae480ceaad340,3de2154583c5b210118ae480ceaad33f,4295114983c5b210118ae480ceaad322,63b41dc583c5b210118ae480ceaad393,63b41dc583c5b210118ae480ceaad3ad,6ab199c183c5b210118ae480ceaad396,6fb41dc583c5b210118ae480ceaad393,75e2154583c5b210118ae480ceaad340,abb41dc583c5b210118ae480ceaad393,afb41dc583c5b210118ae480ceaad392,afb41dc583c5b210118ae480ceaad3ac,b1e2154583c5b210118ae480ceaad340,c695114983c5b210118ae480ceaad322,dea8d0998385f210118ae480ceaad347,e7b41dc583c5b210118ae480ceaad393,fde2154583c5b210118ae480ceaad33f"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.employee_name.first_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:51:49</sys_created_on>
+        <sys_id>0695114983c5b210118ae480ceaad322</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:51:49</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c5f357bd-780d-4b3b-a800-d990db21c436</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.to}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:06</sys_created_on>
+        <sys_id>27b41dc583c5b210118ae480ceaad393</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:06</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>be28b1bb-6c98-40ac-b37d-7d0829caa3d3</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.reason}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:40:03</sys_created_on>
+        <sys_id>39e2154583c5b210118ae480ceaad340</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:40:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>248db4eb-0280-4ccc-b521-f9b891d6b699</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.employee_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:40:03</sys_created_on>
+        <sys_id>3de2154583c5b210118ae480ceaad33f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:40:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a87412d9-08af-45c1-9591-4f9bcb7957cb</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.employee_name.first_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:51:49</sys_created_on>
+        <sys_id>4295114983c5b210118ae480ceaad322</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:51:49</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>90e379d4-ebc3-4c77-82ed-68c6faf99659</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.from}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:06</sys_created_on>
+        <sys_id>63b41dc583c5b210118ae480ceaad393</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:06</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a1aca9d7-49c2-41ce-bbec-de6812ae6291</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.employee_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:06</sys_created_on>
+        <sys_id>63b41dc583c5b210118ae480ceaad3ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:06</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>3d2408aa-9290-4bd4-9bfd-7a744c7099cf</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{b2075c67-ec84-4bc1-8173-11313878c5b3.email.mailbox.sys_scope.template}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:34:55</sys_created_on>
+        <sys_id>6ab199c183c5b210118ae480ceaad396</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:34:55</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>e953cb9e-1b8e-46f4-8437-7fd936ab796a</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.status}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:06</sys_created_on>
+        <sys_id>6fb41dc583c5b210118ae480ceaad393</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:06</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>7a174176-38cf-4191-b77f-6860fea34844</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.status}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:40:03</sys_created_on>
+        <sys_id>75e2154583c5b210118ae480ceaad340</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:40:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c54ec9d8-1a23-4207-a6fa-17566efa7e1c</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.reason}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:06</sys_created_on>
+        <sys_id>abb41dc583c5b210118ae480ceaad393</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:06</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>7aa8931c-189e-4025-add3-bcd81f72ddd8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.employee_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:05</sys_created_on>
+        <sys_id>afb41dc583c5b210118ae480ceaad392</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:05</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>7a4d5f60-0527-43df-95cc-dc6168dcc3eb</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6149ec58-5d5b-42c6-b07a-a51805f15728.record.employee_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:06</sys_created_on>
+        <sys_id>afb41dc583c5b210118ae480ceaad3ac</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:06</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>0ac36d1f-fca5-416c-aa6d-d9924b7bcf5f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.to}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:40:03</sys_created_on>
+        <sys_id>b1e2154583c5b210118ae480ceaad340</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:40:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>de902240-0188-432c-9e34-b31ac55f59c2</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.employee_name.first_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:51:49</sys_created_on>
+        <sys_id>c695114983c5b210118ae480ceaad322</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:51:49</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>5d2d4ebb-eefa-44be-b4d6-e312ef31b7bb</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{02c94dd9-2e8b-44b4-9d3b-82cd0588074a.numofleaves}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-05 09:04:05</sys_created_on>
+        <sys_id>dea8d0998385f210118ae480ceaad347</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:05</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>3a75de3e-6a44-4ae9-a2cd-efe93ed666e0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.leave_category}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:06</sys_created_on>
+        <sys_id>e7b41dc583c5b210118ae480ceaad393</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:06</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c5061504-4949-4997-b837-09dea0c51c34</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>25a47dd383826610118ae480ceaad36f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.from}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:40:03</sys_created_on>
+        <sys_id>fde2154583c5b210118ae480ceaad33f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:40:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>07c9d78d-d79f-46ec-8f72-d5a9ce7a6cd9</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=25a47dd383826610118ae480ceaad36f"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_25a47dd383826610118ae480ceaad36f</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 18:00:30</sys_created_on>
+        <sys_id>3118751b83826610118ae480ceaad341</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-15 18:00:30</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_25a47dd383826610118ae480ceaad36f</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 18:00:31</sys_created_on>
+        <sys_id>7118751b83826610118ae480ceaad347</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-15 18:00:31</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_25a47dd383826610118ae480ceaad36f"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_25a47dd383826610118ae480ceaad36f"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Approval workflow for Approving or rejecting attendance</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>attendance_request_flow</internal_name>
+        <label_cache>[{"name":"Created_1.current.employee_name.first_name","label":"Trigger - Record Created➛Apply Attendance Record➛Employee Name➛First name","reference":"","reference_display":"First name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"first_name","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null],"af75f93c-12b7-4ba4-bb4f-0850e8d6ada1":[null]}},{"name":"b2075c67-ec84-4bc1-8173-11313878c5b3.email.mailbox.sys_scope.template","label":"1 - Send Email➛email➛Mailbox➛Application➛Template","reference":"","reference_display":"Template","type":"choice","base_type":"choice","parent_table_name":"sys_scope","column_name":"template","choices":[{"label":"-- None --","used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"ESA","reference":false,"image":"","rawLabel":"ESA","selected":false,"missing":false,"value":"esa","parameters":{"name":"sys_scope","dependent_values":[""]}},{"used":false,"label":"Service","reference":false,"image":"","rawLabel":"Service","selected":false,"missing":false,"value":"service","parameters":{"name":"sys_scope","dependent_values":[""]}}],"usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"{{static.649326e8838a6210118ae480ceaad3be}}","label":"Uday ","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"83ceaa8e-053e-4b8e-8d3b-f2f341742dce":["approval_conditions"]}},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Apply Attendance Record","reference":"x_1638726_eportal_apply_attendance","reference_display":"Apply Attendance","type":"reference","base_type":"reference","usedInstances":{"5332c42d-daeb-485a-a8b8-172bb713baa8":["record"]},"attributes":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛Apply Attendance Record","reference":"x_1638726_eportal_apply_attendance","reference_display":"Apply Attendance","type":"reference","base_type":"reference","usedInstances":{"f79ef0bf-748a-428d-a962-050273fe05a4":["record"],"6af56f29-e685-48fa-ae92-9f161873a4d6":["record"],"6149ec58-5d5b-42c6-b07a-a51805f15728":["record"],"987877df-bd49-4b35-896c-8e1e82200f1f":["record"],"83ceaa8e-053e-4b8e-8d3b-f2f341742dce":["record"],"5155c772-98bb-4db3-8127-c6aa9fcc91ce":["record"],"f11395b7-2a60-43a6-b6c5-de0580917a1d":["record"],"8899327e-6dc6-48f9-96a8-08ef73a01bd3":["record"]},"attributes":{}},{"name":"Created_1.current.employee_name","label":"Trigger - Record Created➛Apply Attendance Record➛Employee Name","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"employee_name","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":["ah_to"],"af75f93c-12b7-4ba4-bb4f-0850e8d6ada1":["ah_to"],"02c94dd9-2e8b-44b4-9d3b-82cd0588074a":["empsysid"],"e7ed59af-bd3d-4939-90ab-835ed10a6943":["empsysid"]}},{"name":"Created_1.current.employee_name.manager","label":"Trigger - Record Created➛Apply Attendance Record➛Employee Name➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"f79ef0bf-748a-428d-a962-050273fe05a4":["approval_conditions"],"83ceaa8e-053e-4b8e-8d3b-f2f341742dce":["approval_conditions"],"b2075c67-ec84-4bc1-8173-11313878c5b3":["ah_to"]}},{"name":"Created_1.current.status","label":"Trigger - Record Created➛Apply Attendance Record➛Status","reference":"","reference_display":"Status","type":"choice","base_type":"choice","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"status","choices":[{"label":"-- None --","used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"Draft","reference":false,"image":"","rawLabel":"Draft","selected":false,"missing":false,"value":"draft","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Submitted","reference":false,"image":"","rawLabel":"Submitted","selected":false,"missing":false,"value":"submitted","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Approved","reference":false,"image":"","rawLabel":"Approved","selected":false,"missing":false,"value":"approved","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Rejected","reference":false,"image":"","rawLabel":"Rejected","selected":false,"missing":false,"value":"rejected","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}}],"usedInstances":{"4444fcec-bc83-4753-a6eb-f77ba4a14ced":["condition"],"0954bba1-a6b3-45e1-9856-fff33f109c21":["condition"],"02c94dd9-2e8b-44b4-9d3b-82cd0588074a":["status"],"e7ed59af-bd3d-4939-90ab-835ed10a6943":["status"]}},{"name":"6af56f29-e685-48fa-ae92-9f161873a4d6.record.employee_name","label":"4 - Update Record➛Apply Attendance Record➛Employee Name","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"employee_name","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"6af56f29-e685-48fa-ae92-9f161873a4d6.record.from","label":"4 - Update Record➛Apply Attendance Record➛From","reference":"","reference_display":"From","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"from","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"6af56f29-e685-48fa-ae92-9f161873a4d6.record.to","label":"4 - Update Record➛Apply Attendance Record➛To","reference":"","reference_display":"To","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"to","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"6af56f29-e685-48fa-ae92-9f161873a4d6.record.status","label":"4 - Update Record➛Apply Attendance Record➛Status","reference":"","reference_display":"Status","type":"choice","base_type":"choice","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"status","choices":[{"label":"-- None --","used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"Draft","reference":false,"image":"","rawLabel":"Draft","selected":false,"missing":false,"value":"draft","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Submitted","reference":false,"image":"","rawLabel":"Submitted","selected":false,"missing":false,"value":"submitted","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Approved","reference":false,"image":"","rawLabel":"Approved","selected":false,"missing":false,"value":"approved","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Rejected","reference":false,"image":"","rawLabel":"Rejected","selected":false,"missing":false,"value":"rejected","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}}],"usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"6af56f29-e685-48fa-ae92-9f161873a4d6.record.reason","label":"4 - Update Record➛Apply Attendance Record➛Reason","reference":"","reference_display":"Reason","type":"string","base_type":"string","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"reason","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"6af56f29-e685-48fa-ae92-9f161873a4d6.record.leave_category","label":"4 - Update Record➛Apply Attendance Record➛Leave Category","reference":"","reference_display":"Leave Category","type":"choice","base_type":"choice","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"leave_category","choices":[{"label":"-- None --","used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"Work From Home","reference":false,"image":"","rawLabel":"Work From Home","selected":false,"missing":false,"value":"work_from_home","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Work From Office","reference":false,"image":"","rawLabel":"Work From Office","selected":false,"missing":false,"value":"work_from_office","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Comp-Off","reference":false,"image":"","rawLabel":"Comp-Off","selected":false,"missing":false,"value":"comp_off","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Sick Leave","reference":false,"image":"","rawLabel":"Sick Leave","selected":false,"missing":false,"value":"sick_leave","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"General Leave","reference":false,"image":"","rawLabel":"General Leave","selected":false,"missing":false,"value":"general_leave","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Maternity Leave","reference":false,"image":"","rawLabel":"Maternity Leave","selected":false,"missing":false,"value":"maternity_leave","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"On Duty travel","reference":false,"image":"","rawLabel":"On Duty travel","selected":false,"missing":false,"value":"on_duty_travel","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}}],"usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]}},{"name":"6149ec58-5d5b-42c6-b07a-a51805f15728.record.employee_name","label":"8 - Update Record➛Apply Attendance Record➛Employee Name","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"employee_name","usedInstances":{"af75f93c-12b7-4ba4-bb4f-0850e8d6ada1":[null]}},{"name":"Created_1.current.from","label":"Trigger - Record Created➛Apply Attendance Record➛From","reference":"","reference_display":"From","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"from","usedInstances":{"02c94dd9-2e8b-44b4-9d3b-82cd0588074a":["fromdate"],"e7ed59af-bd3d-4939-90ab-835ed10a6943":["fromdate"]}},{"name":"Created_1.current.to","label":"Trigger - Record Created➛Apply Attendance Record➛To","reference":"","reference_display":"To","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"to","usedInstances":{"02c94dd9-2e8b-44b4-9d3b-82cd0588074a":["todate"],"e7ed59af-bd3d-4939-90ab-835ed10a6943":["todate"]}},{"name":"Created_1.current.leave_category","label":"Trigger - Record Created➛Apply Attendance Record➛Leave Category","reference":"","reference_display":"Leave Category","type":"choice","base_type":"choice","parent_table_name":"x_1638726_eportal_apply_attendance","column_name":"leave_category","choices":[{"label":"-- None --","used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"Work From Home","reference":false,"image":"","rawLabel":"Work From Home","selected":false,"missing":false,"value":"work_from_home","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Work From Office","reference":false,"image":"","rawLabel":"Work From Office","selected":false,"missing":false,"value":"work_from_office","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Comp-Off","reference":false,"image":"","rawLabel":"Comp-Off","selected":false,"missing":false,"value":"comp_off","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Sick Leave","reference":false,"image":"","rawLabel":"Sick Leave","selected":false,"missing":false,"value":"sick_leave","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"General Leave","reference":false,"image":"","rawLabel":"General Leave","selected":false,"missing":false,"value":"general_leave","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"Maternity Leave","reference":false,"image":"","rawLabel":"Maternity Leave","selected":false,"missing":false,"value":"maternity_leave","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}},{"used":false,"label":"On Duty travel","reference":false,"image":"","rawLabel":"On Duty travel","selected":false,"missing":false,"value":"on_duty_travel","parameters":{"name":"x_1638726_eportal_apply_attendance","dependent_values":[""]}}],"usedInstances":{"02c94dd9-2e8b-44b4-9d3b-82cd0588074a":["leavecategory"],"e7ed59af-bd3d-4939-90ab-835ed10a6943":["leavecategory"]}},{"name":"02c94dd9-2e8b-44b4-9d3b-82cd0588074a.numofleaves","label":"5 - Calculate Leaves➛NumOfLeaves","type":"integer","base_type":"integer","usedInstances":{"8d15faba-731f-4ca9-8a4a-0c8b486ee7e8":[null]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"b5e639ee-c9fe-4da5-ba8e-a574744db711"}}]</label_cache>
+        <master>true</master>
+        <name>Attendance Request Flow</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Attendance Request Flow">25a47dd383826610118ae480ceaad36f</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 18:00:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0828b51b83826610118ae480ceaad348</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:07</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=0828b51b83826610118ae480ceaad348"/>
+    <sys_variable_value action="delete_multiple" query="document_key=0828b51b83826610118ae480ceaad348"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=0828b51b83826610118ae480ceaad348"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=0828b51b83826610118ae480ceaad348^sys_idNOT IN8828b51b83826610118ae480ceaad349"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>0828b51b83826610118ae480ceaad348</id>
+        <name>Attendance Request Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 18:00:40</sys_created_on>
+        <sys_id>8828b51b83826610118ae480ceaad349</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-15 18:00:40</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=8828b51b83826610118ae480ceaad349"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=0828b51b83826610118ae480ceaad348^sys_idNOT IN8828b51b83826610118ae480ceaad374,c828b51b83826610118ae480ceaad34a"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Attendance Request Flow">0828b51b83826610118ae480ceaad348</model>
+        <model_id>0828b51b83826610118ae480ceaad348</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_0828b51b83826610118ae480ceaad348</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 18:00:40</sys_created_on>
+        <sys_id>8828b51b83826610118ae480ceaad374</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:06</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8828b51b83826610118ae480ceaad374"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Attendance Request Flow">0828b51b83826610118ae480ceaad348</model>
+        <model_id>0828b51b83826610118ae480ceaad348</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_0828b51b83826610118ae480ceaad348</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 18:00:40</sys_created_on>
+        <sys_id>c828b51b83826610118ae480ceaad34a</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:06</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c828b51b83826610118ae480ceaad34a"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=0828b51b83826610118ae480ceaad348"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0828b51b83826610118ae480ceaad348"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=0828b51b83826610118ae480ceaad348^sys_idNOT IN5428b51b83826610118ae480ceaad380"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">0828b51b83826610118ae480ceaad348</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 18:00:40</sys_created_on>
+        <sys_id>5428b51b83826610118ae480ceaad380</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:02:40</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeACuviat2ySRQNsN4DjbR+ygUBJpE2UJl2RUuIu8u8d6mZZkh07VrbOSwCRNOfw8MyZYR5+mAz5mJkX5gz5DJs9k3KFI47YbL3CMKz0sMfRUs8tEQ+REtHavFBRjHsmicRyhpcrhhQsJohJGBRRiCPzwu6ZCWIxvl/L2xB2gt+n2+R7mvk0fD979tAdj5yhh1ciUoh5aLViaw8phSEgD/TikEoIs/4z/82lXmFcVlcEC8rCCHPz4uGxZ65QBNGURvKjNkU1nIAEaOJgK3Bt13Esyxn3bX/o+rYTughbFmxYp6YGX7UwtDk7ftbQcFjS0iAvwii842xdrlgA9xlRS/Qs6b+w+9jS6wgG7AHO5spPL6ckGw4Wggb4bqWo4NlIhjObFCxe8q8Zfk0mJihmqiATRmIJ++GVhqxB5IjI/UI8TYuAnylPT5dPMhEgVn7BZUXUjxWWmnBCGVDvZdxIEUcp+unN1d302vvrcnb1+83Um97cz6a3V7Oba/MlPZf3T6x3zBDmWLzsOC+lAj5TzPQF8njpA5qeKYOIrtRloGhSiPCltxH2leAhTVlpiDsopuS2uIvT71O3Ze3Ud1CJWGhcKqRi+T22LDeUsb+koNzwaNEOhwiFGO0QrU8qoq0euwWXamGgerR98s1HDtFv37L+JwXnBvVWAS9FiNn1ZjsTJudzkDTlq1hptp4QV9JTwkNh6FV41EsB02uKzs7WlPXrgo5iDlt45Q01ZZ0SWTL6hUo4wAMkZcFWuiXMky/5ltOYGwKuEv4YQRwBWcoobI7cLtE855jcY4YDVZEF+SarX39QKSmfV1CXQVNWGjHLcCAvozhSFlueGPyxy5xukp7UyKwVqKNz27YJ8TFxrJHObNtyfWJbI2uASOhaVuBUcrsJZidKVZPEu+T4cRkuUzGyA6RXpzgHb1Wz4SAZJdsaLEjQEsmN5KobaHZH0BwNrWaI7lGOWMoyG77eVue+o3XcCqAw0Q1aeKgx6gUHOCBh4gnM+A3u56Pg73kkYh7W7UjvaVBubFYYv+T8/dqhExIR4f0AtleckwduaC+Ei/i6A/dzie1PcB9bYHou+J0/mEz8ADmEjIYj7Ng199vAaMX2IVzvFbUlbXLd5YCtwkna9HaE950AsOGDRwM83QFzYbb6Xzb3MZzuaYG5B1Ajj2kvaxjenNEQF3PdZnsjdLLJ71MznownwcAejYIRvGMg40kf+8juOwM0GQ3d8aCW8Q0o+2CqFmZ+yutGrmUKZIcbfMumzuut/p6ylVgpXY6Or9Ic+tj0NygLUqmU+lqM1FREZHwV/LfbzTrjHkMBTJ+4XZXrQ1DoizXeF4Yv1KLRL0DoTzC+FVr3mTtYObsnVU0kyfZZT35S4f54MCFuu8WQSZvFbMDshnn27cWBGZLszLW2PuNQwSetebOzMXiDhGsyqXYMe1qarkixOyfFeT9S3JPbqCIXd74j3wL2A5WwtK84pY7pmNgTpGre18KACQOCGJQY+f8WcWj4a0MtMFDKoF+GgIaOfqprV6tIE0qp4J8LJOvAG9UMho28gTq/QlWTQrcvYByO0GDg7uiHJ/UXcBugV/Cefdk6OiuStiTbW7uO27e+Z2v1qkh2WxEH1qVOT91enE47dWt5eu3Upxeefe/3FhRnWlIe/wOFbQETZB8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=0828b51b83826610118ae480ceaad348^sys_idNOT IN03c11ccd8341b210118ae480ceaad33a,19c574cd8305b210118ae480ceaad3ca,5dc574cd8305b210118ae480ceaad3c9,66f21c918385f210118ae480ceaad308,83c11ccd8341b210118ae480ceaad33c,8bc11ccd8341b210118ae480ceaad33c,c3c11ccd8341b210118ae480ceaad33b,f2f21c918385f210118ae480ceaad309"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">0828b51b83826610118ae480ceaad348</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 13:55:36</sys_created_on>
+        <sys_id>03c11ccd8341b210118ae480ceaad33a</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 16:32:47</sys_updated_on>
+        <ui_id>b2075c67-ec84-4bc1-8173-11313878c5b3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XXU/jOBSG/4oVcdkNaUtbytWyIAQSM7MCdvZiGFWO4zRenDhrO3S6Vf/7HiduPlqmNENHC1quoP44fs/x+9jOl4XDAufEOQqOvaEfHuGR1+/1Pe+4Nx77/XHoHY/GXpcETsdJcExhpKRESPP7EfPMNMC/AVMpx/PPVQuJGA8kTZyTL187ToolTNZUOieLta5dV+fYpxyG3mE5pRrdrFSsq9Lz1PwOBMlimugJWzVe2wDntgddnUMPTDKqvI5Dv2maBBTkhJgr2nFinARYCzkvWyTFwaeEVw0RSzSEPFVKEIY1VUhHFNEYM45mTEcIo0KY65h43xT7B8T1eyZUSKEGxGhlCWEBKHJqzRNbUui+qrrDc6zxrZYZ0ZksKy0YoaqoZkBDnHF9Vm8rBnxKNRNJMUVjn69mC57FyceiiE4ZoLaTmQIxNDW1McnC4pB4eBuJ2c1K7AVL8iraqnBBMC9/hbcUSxJdMMrNVidZ7MPYjoO1lszPtJEJpuAwqlpnkks1a8FIymm+lTFOU5ZMJ6kUjyxfEOTH7pTDDzfkYgbzFZsmLiYmVxd2D7sX0H6eN3/GkpnEP0AYmLzsOGquzjhWqkof6j/5OzPqi2I05ZjZk9xwZjKRLNWnsNQjtckuO5am7nibn4Ojyre1mHslagcFFVHGDU8rsjRttF3X56KPRYdlqduSpcJRFqU74EcXiBfkIG3llfgce018voPN68ClhGBnXppc/Bzvg0nUpDCwzS1f/AeYeI4Ebzj0/aE/GPUrH45JGIz8cIhHpF/5bgbnp4yxfJjk52cNh+4mD/ZkaMfEDlpWTMCZy7OAoj9XorbptJD4QsAhlqwTAkoPL/LqloT0XnTbFNZEWiDYTD6HO6aUZBqrG0hHWCOmkILdctGdQMxmVZvRQXORoThTGoZp6GnA17i2jl4vd9YOtvX8Sa+8CTD3D+Bg+0WAK2PjaKJFDbvF4gwsqGkw6bokk9K4iMYpF3Na3AUueBZPqVwu0SahLWe3I3mHpMrbTWxmaIFVsJ/JdI3X21WjZbW/ndXi8tpAtXZZea8Xm7dChRHOWcxyQxQ87x+UYKunqNewESE1UB6EpJKpiD1QFXndX6fm9HUh300qtg1th8AOclcInJ1tam+DwNGPXVfvDLw5Brpbv8PpsOEjvwHBPr5Znl99Zenf1jzttzb14N3U/xNTD7bbijSMpDL/L0p0zdinqcmVojuK4/vM83ojhU41PGyw2fYN1z83vOVD53ntKyRuS+VPZdMGjeH7k+c/J2P/GOCtVgp7zfNUBPMaA8bIfZIio/kXzZJ5TKgUQvtQmIe8M7h37oth9JKhg4V93Lsm5LJTzD9MiwH3Sat4B4vmd0MeEkVY5d+/jAYoFBLBpkA1DGSH8BUOAIZSxCDE/Fma7+KDhRZLt1jZl0Xo32GoovCx+8joDIHFTcgcX4goqWHnBCb+cXO1fFEKN3SKZaA6zdUvb8pTooq8eaLYldoW9ycWDx3uq3xPl2cV/3sFaneG7mD88llR2H6DA3t6Rjrma2fn5d2H6+rkHL3wUTEcDPrD97Pzxa+KdBb0AinS1Oa255fF138BrHHJATYbAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">0828b51b83826610118ae480ceaad348</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>0954bba1-a6b3-45e1-9856-fff33f109c21</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 16:32:46</sys_created_on>
+        <sys_id>19c574cd8305b210118ae480ceaad3ca</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 08:39:15</sys_updated_on>
+        <ui_id>af75f93c-12b7-4ba4-bb4f-0850e8d6ada1</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">0828b51b83826610118ae480ceaad348</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>4444fcec-bc83-4753-a6eb-f77ba4a14ced</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 16:32:46</sys_created_on>
+        <sys_id>5dc574cd8305b210118ae480ceaad3c9</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:07</sys_updated_on>
+        <ui_id>8d15faba-731f-4ca9-8a4a-0c8b486ee7e8</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Calculate Leaves">a942d8518385f210118ae480ceaad3a1</action_type>
+        <action_type_parent display_value="Calculate Leaves">dd2084198305f210118ae480ceaad345</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a942d8518385f210118ae480ceaad3a1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">0828b51b83826610118ae480ceaad348</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>4444fcec-bc83-4753-a6eb-f77ba4a14ced</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-05 08:39:15</sys_created_on>
+        <sys_id>66f21c918385f210118ae480ceaad308</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 08:39:15</sys_updated_on>
+        <ui_id>02c94dd9-2e8b-44b4-9d3b-82cd0588074a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2WW0/bQBCF/4ufs5HXt9i8VVAkpLZIpeUFIWu8Ow4rrS/YayCN+O8dx5eElIZEgj5QXiJ5PLN7zsl8Sq6WlpLWkRVIz5Ghz0M39FOH25yHgF5oCwSQbmJbEyuHDKkzrYpMgkGq3IFu2tJyeVwhlWTMp6KpKszNtG17fKQmqepSw+Ky76WKuFFaUpN1dHU9sUqo6GCDlXW03Hq1rzINCepe2kkn7U+xZlG2lblWEuON2pd+uB8sKtlK4RMLHwzmEklDCrrGiZVBTnNFtbCOTNVQgUzL81wvxo4blZvOYwYPtfpFF3p225cimRK9//Ex7rPpyikpgAs6WZimGqMqlMC6i0NiCo02x5u1ruG8NKrIuxEDiR6mC91k+bcuCms8YOOraGoSgWXrs1Xe20gvbor774PKU5WvIulf6kKAHp/AmEoljWn1LK1G/Xgm5a66lTNqzOjOOIOyVPk8LqviTq3uIdnZdHXANNXFPemr1Tyfgmg9TulMmJ5S/WRVvoRKtYa/0jE03F72M1e3DZ61uxMlgeO4bsL4jD48yZFFrseZK2eey50o8WVkPU6selEfa6jrdVT0HcW3TWu0C66PKO5SbkdEpUrziUTdYZ/G42SAKdq5sv56P02xB0qmeB2QXlY1gGSKpxiNMg+DyPmA6B1AJDCx/cj1GedewLwEOUtEGDDHj3wQ6HsQhm8AEe5e12i9nZiVdDcN7caI2nSxQIzbseeI2m/oMOj2cDFA9zkrLxb12cmzxnrwalqUfL4F3cVQ7LFzXwu70Lb/S/DGlJ9CN+b8T7CTiXQwCEOGPgDznBAYyDRijgyiMLUhkWi/AXaOv2thBay3UyPcoSBe5u1a7WZv1RsPzfvC98zUYfTtYWagb3XX8drNX0wewqH3weE74FBwj7tRiCx1pKCfP24zWqCABZ4IwlnkzRwOb8Ah7F7djT9ntQHT1C8A2DXtC95G92HA7aF6AG6UvW3jEMT8D8TeAWKBO0t8dDmb8dBnHueSQTATTCDtjORBhH76iohd/wYFdMqT9RAAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">0828b51b83826610118ae480ceaad348</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>4444fcec-bc83-4753-a6eb-f77ba4a14ced</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 13:55:36</sys_created_on>
+        <sys_id>83c11ccd8341b210118ae480ceaad33c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 13:55:36</sys_updated_on>
+        <ui_id>6af56f29-e685-48fa-ae92-9f161873a4d6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBT8K8hnFCWEspQbAiGt1G2ldsWlW0WP+AUsOR9rOxQW8d/3OXEggrZLpV7QcvP7cGYmM+R5xwRnI9ZH7ge3wSAOgzDs+X5v2A8Wg3AR9HgIiAHrsgxSpEmFca44ndcgS1vY7SYKwSCPAi8ulcLM7PfU50IXErZzN0aVeCUkpz4bPb90WQGKbjSo2Gh30roUkoQFShp9bDCdYjTbwp55Hpcp4YpEU7xzm1PX6XyfUoeWLJzA7zLcGMw4EpAEpMYuSyHjYHK1ZSOjSioQaf6Qye1hYiUyUxNNYaPFH3py37dzCRKz2IlwOEZOoLqcTMHAE90cm1Id9MpFjLrWhGMCpTSTdq0eeCiMyLN6xcBCNtu5LNPsvlaEHS5ovY9SEwgsLE+LvKaVPK3y18cG5ExklSSOosxjkIcTGKPEojQWzo6hxErjFIpCZMuoUPlaVMsEJfWWkg5eIvNXeqYWy8yD2OL2SFXwZlSfVuU5KGFJ/KBraHnfZXqrJxK0PlIhDaPfpUVSE3MUokqFSoKocoJdjpUozJgetUYHfN91pl/cfOSw+PZoqNadR+NvomAQDr/1BhEWuTIgI4IstxHJQnjAvvGzFIztRGfcnvhcKi7A3KTiZ+WFtzm4YJzV7tq7nfu64WJx82WxGF5TLByNq8/Fv9Lg9z78v205qQqAbiVBGzCl/lX6fsgJHhFEfu79d6Y+5/8LUDb+nwmUXL8BuzE/pgTPYFTTOAmAa3bmrnn4NnxZCoKBX/2uKAv/zSfi5S9r3dfJGQkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">0828b51b83826610118ae480ceaad348</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>0954bba1-a6b3-45e1-9856-fff33f109c21</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 13:55:36</sys_created_on>
+        <sys_id>8bc11ccd8341b210118ae480ceaad33c</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 08:39:15</sys_updated_on>
+        <ui_id>6149ec58-5d5b-42c6-b07a-a51805f15728</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K8jPCCWEMsobAiFN6lqpnXjpquhiX8CT8zHboTDEf9914kAEXUelvqDx5vvhnHNyDnneMSnYkPVQBOFt2OdRGEXdIOgOeuG8H83DrogAMWRtlkKCNKmRZ1rQeQ2qcIXdbqwRLIo47PBCa0ztfk99IU2uYDvzY1ThK6kE9dnw+aXNctB0o0XNhruT1qWQFMxR0ehjjekUo93m7iwyXiSEK5Z18c5vTnyn9XVCHVpycMKgzXBjMRVIQBagDLZZAqkAm+ktG1pdUIFIi4dUbQ8TK5naimgCGyN/05N7gZtbIDHjXoTDMfYCVeXFBCw80c3cFvqgVyY5mkoTgQsolB03a9XAQ25lllYrFuaq3s5UkaT3lSLscEHjfRSGQGDueDrkFa3F0yp7faxBTmVaSuIpqoyDOpzAWi3nhXVwdgwVlhonkOcyXca5ztayXCYoSWep6NBZqOyVnmnkMu0Ad7g7pCp0plSflOUZaOlIfKNraHnfZmZrxgqMOVIhDeNfhUNSEfMU4lKFUoK4dIJb5lrmdkSPWqMHvm97089v3nMYvz0aqnHn0fibOOxHgy/dfox5pi2omCCrbUyyEB5wb/wsBSM30Ro1Jz6Wigsw16n4XnrhbQ4+GGe1u+Zu675q+FjcfFosBtcUC0/j6nPxrzQE3Xf/bxtOKgNgGkkwFmxhfhRBEJFdfyKnr8G59/8y9TH/X4Cy9v9UohLmDdi1+TEheBbjisZJAHyzNfPNw7fh01IQ9oPyd0VZ+G8+ES9/AFvzZ2sZCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">0828b51b83826610118ae480ceaad348</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 13:55:36</sys_created_on>
+        <sys_id>c3c11ccd8341b210118ae480ceaad33b</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 16:32:47</sys_updated_on>
+        <ui_id>83ceaa8e-053e-4b8e-8d3b-f2f341742dce</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXW/iOBT9K8jPlE0IhMAbKqo0q/mQ2s68lCoyzg31yCSZ2OmURfz3uY6djwHK0F3modt5QfL1vc65J+fYMXcbwiMyIaMg7sN43HcWruN4jhMMmRN4sPBG/sijzCFdktAVYGYOLM0jHD9SUejAZnOZA1UQhW6PFXkOidpucT7iMhN0/cWmYYQ9cBHhPJnc3XdJRnNcUUFOJpudqVMhCboAganXFaZdjGqd6XGUsmKFuEJeBd/bypmd6byb4QwWaThOl8CTgiQCxBFTIaFLVjSJqErzNZmovMAA9hx9SsS6znjgiTJ9ruiT5P/gg72+zosBG2OWg3oYWn5MOJ5RRW9wZaaKvKYr5QykoSSCmBZCXbZjJuFTpniamBJFF6KqTkWxSj4aQki9QOt1FBJBQKb71MhNW/HNQ/r9ugJ5xZOSEduiSBkV9YgqlfNFoTScDQEBJcUrmmU8WYZZnj7yshihrHpLgYNeLNLv+EzJl0mPMo27h6zS3hXGZ2X4C825buIDLoPF2y6Ra3kpqJRNK8hh+K3QSExjtoWwZMFQoOtYzjM1xac8gsW87Vq5L9hRbbFGSma5Ru1Poet7wajvh5CluaIiRKBiHSIZiILq97wn/anO6EzbGS+zwglwKyvcWrw78K0RymFYzv3sg7Ks89FMWBu4x21gI40PjIAO2CBwXpENbFuv3ge/sgAMfG+IP6PYc9y+6wTgBwEbO5QFvj8ceI2GEAH2gErHVy1x7cYMZ9jlT4BRSXtqcXSuKxzPArRyl/hikuWO1G+qoJV5/4Uyf367d/23JPSC3+6wbCJ7PP8eR+jHfU74twLeaR35/YU/doLoIoqdxcUg8IYXlIFzAb47hGHks6Hr/QYXOe6xnTkKDog05iDa309SUVXIfSvV8ZcZ6gREe4a6spCeg2rtVA4PnR5l/c7pcT5bBY7zmnz1lr6j2FGxQesQ+ZoWeXJA/Wc4Qk4AUSn+b4NiV/C74P6N3r0/ev//630wPCq11od3vYeyNIm4Rixbqjc7L8hr+ApMyWmy/nx34B7dg1Um0jWYT/YeyokuId9u7w/eMf7rii9z3QlU1NfzQoD8FTXWc823nC1q+675ArST1nuDc13YX5n13spdhR3VWjxutBUVSBBKvv3/1JwY2HMymZMkTWBOunOis0ItrjKMGQiunihjm812ayJFTu0CbmvYVEd0LctMyR4gQm2W0Z8iYWkGGz/H32MncFL5b1ZAZ2ZI2aepuipVOA0vfO/Mu7EJ5Up/3fL22Tc829k3+GO/c1yMwmob1Qcb7n5n9OT9D9TCSFczFgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Calculate Leaves">a942d8518385f210118ae480ceaad3a1</action_type>
+        <action_type_parent display_value="Calculate Leaves">dd2084198305f210118ae480ceaad345</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a942d8518385f210118ae480ceaad3a1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">0828b51b83826610118ae480ceaad348</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>0954bba1-a6b3-45e1-9856-fff33f109c21</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-05 08:39:15</sys_created_on>
+        <sys_id>f2f21c918385f210118ae480ceaad309</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 08:39:15</sys_updated_on>
+        <ui_id>e7ed59af-bd3d-4939-90ab-835ed10a6943</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2WW0/bQBCF/4ufs5HXt9i8VVAkpLZIpeUFIWu8Ow4rrS/YayCN+O8dx5eElIZEgj5QXiJ5PLN7zsl8Sq6WlpLWkRVIz5Ghz0M39FOH25yHgF5oCwSQbmJbEyuHDKkzrYpMgkGq3IFu2tJyeVwhlWTMp6KpKszNtG17fKQmqepSw+Ky76WKuFFaUpN1dHU9sUqo6GCDlXW03Hq1rzINCepe2kkn7U+xZlG2lblWEuON2pd+uB8sKtlK4RMLHwzmEklDCrrGiZVBTnNFtbCOTNVQgUzL81wvxo4blZvOYwYPtfpFF3p225cimRK9//Ex7rPpyikpgAs6WZimGqMqlMC6i0NiCo02x5u1ruG8NKrIuxEDiR6mC91k+bcuCms8YOOraGoSgWXrs1Xe20gvbor774PKU5WvIulf6kKAHp/AmEoljWn1LK1G/Xgm5a66lTNqzOjOOIOyVPk8LqviTq3uIdnZdHXANNXFPemr1Tyfgmg9TulMmJ5S/WRVvoRKtYa/0jE03F72M1e3DZ61uxMlgeO4bsL4jD48yZFFrseZK2eey50o8WVkPU6selEfa6jrdVT0HcW3TWu0C66PKO5SbkdEpUrziUTdYZ/G42SAKdq5sv56P02xB0qmeB2QXlY1gGSKpxiNMg+DyPmA6B1AJDCx/cj1GedewLwEOUtEGDDHj3wQ6HsQhm8AEe5e12i9nZiVdDcN7caI2nSxQIzbseeI2m/oMOj2cDFA9zkrLxb12cmzxnrwalqUfL4F3cVQ7LFzXwu70Lb/S/DGlJ9CN+b8T7CTiXQwCEOGPgDznBAYyDRijgyiMLUhkWi/AXaOv2thBay3UyPcoSBe5u1a7WZv1RsPzfvC98zUYfTtYWagb3XX8drNX0wewqH3weE74FBwj7tRiCx1pKCfP24zWqCABZ4IwlnkzRwOb8Ah7F7djT9ntQHT1C8A2DXtC95G92HA7aF6AG6UvW3jEMT8D8TeAWKBO0t8dDmb8dBnHueSQTATTCDtjORBhH76iohd/wYFdMqT9RAAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=0828b51b83826610118ae480ceaad348"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=0828b51b83826610118ae480ceaad348^sys_idNOT IN0bc11ccd8341b210118ae480ceaad33f,83c11ccd8341b210118ae480ceaad33e"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">22c1d8cd8341b210118ae480ceaad3db</block>
+        <comment/>
+        <connected_to>4444fcec-bc83-4753-a6eb-f77ba4a14ced</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">0828b51b83826610118ae480ceaad348</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 13:55:36</sys_created_on>
+        <sys_id>0bc11ccd8341b210118ae480ceaad33f</sys_id>
+        <sys_mod_count>29</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:07</sys_updated_on>
+        <ui_id>0954bba1-a6b3-45e1-9856-fff33f109c21</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnQZDkJmh9CxwEKJA2QBLk0gbCiqRsthSp8mFHFfTvXYqSbeSBNmiOvZmz3OXMaAfuifau9c7e6jNrxVqR5df7hAgVMPzdEwUNJ0tCtWLCCa3KEUjIFqQPhWv+nVPHGUJM2FZCd/e0QjdCMsOn6S0YnOG4Icv+UUkwbKwzqPOPNKeL4nRRZFnx4X1enS6qvGAL4FDgQAkVl3h1NdN6dzkiyYt8XdcG3Doj1Ho6X05TbmZQGxZY5VlC+IPjiiH7ZQ3S8oQ0oBg4bbo9YjiwKyUPwEYoh+NIuPxgxS98sDg5CRdrjhIpj8X9sZwci3B9Dg6QiqfOm+kq3WhBuY3mMF6Dl251jMULV22QGlscVHLu1tI36kt0hOwHzB8IEW+RBG+D0kB90lHfbPTuemZ5IdToylSUmoLcn8Chd5V3gU9PuOQNDiobaFt0tGyN3oqxGbk06VriIa2l3uGjYdtSoIF4isZCeoH4+QjfgRFBxWccg82RZgVW0HLcTByHNnEyJMR2diXB2oNIdLf86QPFKHkSV0Z/Qgs1onVn+PKWTzqG5OmiH+1436/wW+Mql3lKvUFXXGodOG+H4ZvPsgUu8EspeFXvm+Ykfy4nzyTkleEo/hCO8GX+MhtZlv0Pxz+HQ9gyrvSkbXz8DbNxH4IQ39x7TYVFarcB+zT/V4RCh8sl6DG00+ZHEHXAht9GSCq4dQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6ec1d8cd8341b210118ae480ceaad3d8</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Attendance Request Flow">0828b51b83826610118ae480ceaad348</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 13:55:36</sys_created_on>
+        <sys_id>83c11ccd8341b210118ae480ceaad33e</sys_id>
+        <sys_mod_count>27</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:07</sys_updated_on>
+        <ui_id>4444fcec-bc83-4753-a6eb-f77ba4a14ced</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnQdAjNhrfDAcBCqQN0AS5tIGwIimbKEWqfNhxBf97l3rZaBy0RnvszZzlLmdGO3BLtHeNd/ZRL60Va0UWX54jIlTA8HdLFNScLAjVigkntCo6ICJbkD4Ulk1j9JYzhJiwjYT90+sK3QjJDB+mN2BwhuOGLNpfSoJhY5VAlV7TlObZPM+SJHt/lZbzvEwzlgOHHAdKKLnEq6uR1ru7Done5Ov2TcCtM0Kth/PdMOVhBLVhgVWaRIS/OK4Ysl9UIC2PSA2KgdNmPyGGA7tX8ghshHI4joTLL1b8wAez2SxcrDhKpLwvTsdicKyHqxtwgFQ8dd4MV+lGC8ptbw7jFXjpVqdYf+G+CVL7FgelHLu19LX61DtCpgHjB0LEWyTBm6A0UB90VA8bvfs8srwVqnNlKEpNQU4ncOhd6V3g0xIueY2DihqaBh0twgKIrhm51PFa4iGupN7ho2HbYqCBeIzGQnyL+E0HP4ERQcVHHIPNPc0SrKBFt5k4Dm3i5BARu7crCdYeRaK7xXcfKPaSB3FF709ooUY0bokvb/mg4xC9XvSTHW/bFX5rx1mRxtQbdMXF1oHz9nD46pMkZ/BmCi7qvSwn1zCrZmkyO5+Tq/m5nJxJyIXhyH4TjvBl/jAbSZL8D8dfh0PYol/pQVv3+D/MxnMIQv/m5DUVFqk9BuzD+F8RCntcLkFPoZ0234KoI3b4CYkkB2J1BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=0828b51b83826610118ae480ceaad348^sys_idNOT IN03e2554583c5b210118ae480ceaad356,04c45dc583c5b210118ae480ceaad32f,08c45dc583c5b210118ae480ceaad32f,2a95114983c5b210118ae480ceaad3a4,40c45dc583c5b210118ae480ceaad32f,4cc45dc583c5b210118ae480ceaad32e,4fe2554583c5b210118ae480ceaad355,6695114983c5b210118ae480ceaad3a4,76a8d0998385f210118ae480ceaad3cc,88c45dc583c5b210118ae480ceaad32e,8bb1d9c183c5b210118ae480ceaad314,8be2554583c5b210118ae480ceaad356,ae95114983c5b210118ae480ceaad3a3,c3e2554583c5b210118ae480ceaad356,c4c45dc583c5b210118ae480ceaad32e,c7e2554583c5b210118ae480ceaad356,c8c45dc583c5b210118ae480ceaad32f,ccc45dc583c5b210118ae480ceaad32f"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.from}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:40:09</sys_created_on>
+        <sys_id>03e2554583c5b210118ae480ceaad356</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:40:09</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>07c9d78d-d79f-46ec-8f72-d5a9ce7a6cd9</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.employee_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:07</sys_created_on>
+        <sys_id>04c45dc583c5b210118ae480ceaad32f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:07</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>3d2408aa-9290-4bd4-9bfd-7a744c7099cf</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.status}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:07</sys_created_on>
+        <sys_id>08c45dc583c5b210118ae480ceaad32f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:07</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>7a174176-38cf-4191-b77f-6860fea34844</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.employee_name.first_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:51:50</sys_created_on>
+        <sys_id>2a95114983c5b210118ae480ceaad3a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:51:50</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c5f357bd-780d-4b3b-a800-d990db21c436</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.to}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:07</sys_created_on>
+        <sys_id>40c45dc583c5b210118ae480ceaad32f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:07</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>be28b1bb-6c98-40ac-b37d-7d0829caa3d3</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.leave_category}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:07</sys_created_on>
+        <sys_id>4cc45dc583c5b210118ae480ceaad32e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:07</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c5061504-4949-4997-b837-09dea0c51c34</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.to}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:40:09</sys_created_on>
+        <sys_id>4fe2554583c5b210118ae480ceaad355</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:40:09</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>de902240-0188-432c-9e34-b31ac55f59c2</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.employee_name.first_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:51:50</sys_created_on>
+        <sys_id>6695114983c5b210118ae480ceaad3a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:51:50</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>90e379d4-ebc3-4c77-82ed-68c6faf99659</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{02c94dd9-2e8b-44b4-9d3b-82cd0588074a.numofleaves}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-05 09:04:07</sys_created_on>
+        <sys_id>76a8d0998385f210118ae480ceaad3cc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:07</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>3a75de3e-6a44-4ae9-a2cd-efe93ed666e0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.from}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:07</sys_created_on>
+        <sys_id>88c45dc583c5b210118ae480ceaad32e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:07</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a1aca9d7-49c2-41ce-bbec-de6812ae6291</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{b2075c67-ec84-4bc1-8173-11313878c5b3.email.mailbox.sys_scope.template}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:34:57</sys_created_on>
+        <sys_id>8bb1d9c183c5b210118ae480ceaad314</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:34:57</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>e953cb9e-1b8e-46f4-8437-7fd936ab796a</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.employee_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:40:09</sys_created_on>
+        <sys_id>8be2554583c5b210118ae480ceaad356</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:40:09</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a87412d9-08af-45c1-9591-4f9bcb7957cb</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.employee_name.first_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:51:50</sys_created_on>
+        <sys_id>ae95114983c5b210118ae480ceaad3a3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:51:50</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>5d2d4ebb-eefa-44be-b4d6-e312ef31b7bb</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.reason}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:40:09</sys_created_on>
+        <sys_id>c3e2554583c5b210118ae480ceaad356</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:40:09</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>248db4eb-0280-4ccc-b521-f9b891d6b699</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.reason}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:07</sys_created_on>
+        <sys_id>c4c45dc583c5b210118ae480ceaad32e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:07</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>7aa8931c-189e-4025-add3-bcd81f72ddd8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.status}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:40:09</sys_created_on>
+        <sys_id>c7e2554583c5b210118ae480ceaad356</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:40:09</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c54ec9d8-1a23-4207-a6fa-17566efa7e1c</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6af56f29-e685-48fa-ae92-9f161873a4d6.record.employee_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:07</sys_created_on>
+        <sys_id>c8c45dc583c5b210118ae480ceaad32f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:07</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>7a4d5f60-0527-43df-95cc-dc6168dcc3eb</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>0828b51b83826610118ae480ceaad348</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{6149ec58-5d5b-42c6-b07a-a51805f15728.record.employee_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 18:48:07</sys_created_on>
+        <sys_id>ccc45dc583c5b210118ae480ceaad32f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 18:48:07</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>0ac36d1f-fca5-416c-aa6d-d9924b7bcf5f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=0828b51b83826610118ae480ceaad348"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_0828b51b83826610118ae480ceaad348</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 18:00:40</sys_created_on>
+        <sys_id>0828b51b83826610118ae480ceaad352</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-15 18:00:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_0828b51b83826610118ae480ceaad348</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 18:00:40</sys_created_on>
+        <sys_id>5c28b51b83826610118ae480ceaad378</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-15 18:00:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_0828b51b83826610118ae480ceaad348"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_0828b51b83826610118ae480ceaad348"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>25a47dd383826610118ae480ceaad36f</sys_id>
+        <latest_snapshot>0828b51b83826610118ae480ceaad348</latest_snapshot>
+        <compiler_build>glide-yokohama-12-18-2024__patch4-05-14-2025_06-04-2025_1836.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=25a47dd383826610118ae480ceaad36f^sys_idNOT IN9828b51b83826610118ae480ceaad388"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"9828b51b83826610118ae480ceaad388","name":"plan","plan_signature":null}}</plan>
+        <plan_id>25a47dd383826610118ae480ceaad36f</plan_id>
+        <snapshot>c3a968918309f210118ae480ceaad374</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-15 18:00:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9828b51b83826610118ae480ceaad388</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 09:04:07</sys_updated_on>
+        <trigger display_value="">aa5a85498385b210118ae480ceaad3cb</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=25a47dd383826610118ae480ceaad36f"/>
+</record_update>

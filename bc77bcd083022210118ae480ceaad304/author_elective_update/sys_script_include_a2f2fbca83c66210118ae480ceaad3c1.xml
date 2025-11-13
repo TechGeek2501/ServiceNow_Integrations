@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="DELETE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_1638726_eportal.GetMyProfileRedirector</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <name>GetMyProfileRedirector</name>
+        <script><![CDATA[var GetMyProfileRedirector = Class.create();
+GetMyProfileRedirector.prototype = Object.extendsObject(AbstractAjaxProcessor, {
+    getMyProfileUrl: function() {
+        var gr = new GlideRecord('x_1638726_eportal_employee_profile'); // ]]>🔁<![CDATA[ Use your table name
+        gr.addQuery('user_name', gs.getUserID()); // ]]>🔁<![CDATA[ Ensure 'u_user' refers to sys_user
+        gr.query();
+        if (gr.next()) {
+            return '/x_1638726_eportal_employee_profile.do?sys_id=' + gr.getUniqueValue();
+        }
+        return '';
+    }
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-12 05:47:42</sys_created_on>
+        <sys_id>a2f2fbca83c66210118ae480ceaad3c1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GetMyProfileRedirector</sys_name>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name>sys_script_include_a2f2fbca83c66210118ae480ceaad3c1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-12 05:47:42</sys_updated_on>
+    </sys_script_include>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</application>
+        <file_path/>
+        <instance_id>568f29891bea315852a243f4bd4bcb97</instance_id>
+        <instance_name>dev211618</instance_name>
+        <name>sys_script_include_a2f2fbca83c66210118ae480ceaad3c1</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_include"&gt;&lt;sys_script_include action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;active&gt;true&lt;/active&gt;&lt;api_name&gt;x_1638726_eportal.GetMyProfileRedirector&lt;/api_name&gt;&lt;caller_access/&gt;&lt;client_callable&gt;true&lt;/client_callable&gt;&lt;description/&gt;&lt;name&gt;GetMyProfileRedirector&lt;/name&gt;&lt;script&gt;&lt;![CDATA[var GetMyProfileRedirector = Class.create();
+GetMyProfileRedirector.prototype = Object.extendsObject(AbstractAjaxProcessor, {
+    getMyProfileUrl: function() {
+        var gr = new GlideRecord('x_1638726_eportal_employee_profile'); // ]]&gt;🔁&lt;![CDATA[ Use your table name
+        gr.addQuery('user_name', gs.getUserID()); // ]]&gt;🔁&lt;![CDATA[ Ensure 'u_user' refers to sys_user
+        gr.query();
+        if (gr.next()) {
+            return '/x_1638726_eportal_employee_profile.do?sys_id=' + gr.getUniqueValue();
+        }
+        return '';
+    }
+});]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_include&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-06-12 05:47:42&lt;/sys_created_on&gt;&lt;sys_id&gt;a2f2fbca83c66210118ae480ceaad3c1&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;GetMyProfileRedirector&lt;/sys_name&gt;&lt;sys_package display_value="Employee Portal" source="x_1638726_eportal"&gt;bc77bcd083022210118ae480ceaad304&lt;/sys_package&gt;&lt;sys_policy&gt;read&lt;/sys_policy&gt;&lt;sys_scope display_value="Employee Portal"&gt;bc77bcd083022210118ae480ceaad304&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_include_a2f2fbca83c66210118ae480ceaad3c1&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-06-12 05:47:42&lt;/sys_updated_on&gt;&lt;/sys_script_include&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1152782066</payload_hash>
+        <record_name>GetMyProfileRedirector</record_name>
+        <reverted_from/>
+        <source>f477bcd083022210118ae480ceaad309</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-12 05:47:43</sys_created_on>
+        <sys_id>22937bca83c66210118ae480ceaad38f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19762ae0d280000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-12 05:47:43</sys_updated_on>
+        <type>Script Include</type>
+        <update_guid>26937bca98c66210da2b81326e7f648e</update_guid>
+        <update_guid_history>26937bca98c66210da2b81326e7f648e:-1152782066</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-03 06:50:29</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_include">sys_script_include</sys_db_object>
+        <sys_id>136cba42cbb748b483a23bf287214404</sys_id>
+        <sys_metadata>a2f2fbca83c66210118ae480ceaad3c1</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GetMyProfileRedirector</sys_name>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_parent/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_scope_delete display_value="">e0aa93698d4e40d487d1f4feca918f44</sys_scope_delete>
+        <sys_update_name>sys_script_include_a2f2fbca83c66210118ae480ceaad3c1</sys_update_name>
+        <sys_update_version display_value="sys_script_include_a2f2fbca83c66210118ae480ceaad3c1">22937bca83c66210118ae480ceaad38f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-03 06:50:29</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-05 13:18:35</sys_created_on>
+        <sys_id>34d2599583c9f210118ae480ceaad390</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GetLeaveBalance.x_1638726_eportal.user</sys_name>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_security_acl display_value="GetLeaveBalance">63fec95183c9f210118ae480ceaad326</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_34d2599583c9f210118ae480ceaad390</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 13:18:35</sys_updated_on>
+        <sys_user_role display_value="x_1638726_eportal.user" name="x_1638726_eportal.user">3605626c838a6210118ae480ceaad3ec</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

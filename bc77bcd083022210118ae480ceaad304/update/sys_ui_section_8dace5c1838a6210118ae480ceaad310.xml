@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="IT" section_id="8dace5c1838a6210118ae480ceaad310" sys_domain="global" table="x_1638726_eportal_employee_profile" version="3" view="IT_Dept_View">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>last_it_ticket</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 17:24:10</sys_created_on>
+            <sys_id>19ace5c1838a6210118ae480ceaad380</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IT" display_value="IT" name="x_1638726_eportal_employee_profile" sys_domain="global" view="01aca5c1838a6210118ae480ceaad35e">8dace5c1838a6210118ae480ceaad310</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 17:24:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>email_account_status</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 17:24:10</sys_created_on>
+            <sys_id>9dace5c1838a6210118ae480ceaad380</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IT" display_value="IT" name="x_1638726_eportal_employee_profile" sys_domain="global" view="01aca5c1838a6210118ae480ceaad35e">8dace5c1838a6210118ae480ceaad310</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 17:24:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>device_return_date</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 17:24:10</sys_created_on>
+            <sys_id>15ace5c1838a6210118ae480ceaad381</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IT" display_value="IT" name="x_1638726_eportal_employee_profile" sys_domain="global" view="01aca5c1838a6210118ae480ceaad35e">8dace5c1838a6210118ae480ceaad310</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 17:24:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>laptop_serial_number</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 17:24:10</sys_created_on>
+            <sys_id>99ace5c1838a6210118ae480ceaad381</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IT" display_value="IT" name="x_1638726_eportal_employee_profile" sys_domain="global" view="01aca5c1838a6210118ae480ceaad35e">8dace5c1838a6210118ae480ceaad310</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 17:24:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>asset_tag</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 17:24:10</sys_created_on>
+            <sys_id>11ace5c1838a6210118ae480ceaad382</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IT" display_value="IT" name="x_1638726_eportal_employee_profile" sys_domain="global" view="01aca5c1838a6210118ae480ceaad35e">8dace5c1838a6210118ae480ceaad310</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 17:24:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 17:24:10</sys_created_on>
+            <sys_id>95ace5c1838a6210118ae480ceaad382</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IT" display_value="IT" name="x_1638726_eportal_employee_profile" sys_domain="global" view="01aca5c1838a6210118ae480ceaad35e">8dace5c1838a6210118ae480ceaad310</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 17:24:10</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>vpn_access</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 17:24:10</sys_created_on>
+            <sys_id>1dace5c1838a6210118ae480ceaad382</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IT" display_value="IT" name="x_1638726_eportal_employee_profile" sys_domain="global" view="01aca5c1838a6210118ae480ceaad35e">8dace5c1838a6210118ae480ceaad310</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 17:24:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>software_licenses</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 17:24:10</sys_created_on>
+            <sys_id>91ace5c1838a6210118ae480ceaad383</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IT" display_value="IT" name="x_1638726_eportal_employee_profile" sys_domain="global" view="01aca5c1838a6210118ae480ceaad35e">8dace5c1838a6210118ae480ceaad310</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 17:24:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>peripheral_assets</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 17:24:10</sys_created_on>
+            <sys_id>19ace5c1838a6210118ae480ceaad383</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IT" display_value="IT" name="x_1638726_eportal_employee_profile" sys_domain="global" view="01aca5c1838a6210118ae480ceaad35e">8dace5c1838a6210118ae480ceaad310</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 17:24:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>asset_status</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 17:24:10</sys_created_on>
+            <sys_id>9dace5c1838a6210118ae480ceaad383</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IT" display_value="IT" name="x_1638726_eportal_employee_profile" sys_domain="global" view="01aca5c1838a6210118ae480ceaad35e">8dace5c1838a6210118ae480ceaad310</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 17:24:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_assets</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 17:24:10</sys_created_on>
+            <sys_id>15ace5c1838a6210118ae480ceaad384</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IT" display_value="IT" name="x_1638726_eportal_employee_profile" sys_domain="global" view="01aca5c1838a6210118ae480ceaad35e">8dace5c1838a6210118ae480ceaad310</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 17:24:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>IT</caption>
+            <header>false</header>
+            <name>x_1638726_eportal_employee_profile</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 17:24:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8dace5c1838a6210118ae480ceaad310</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1638726_eportal_employee_profile</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+            <sys_update_name>sys_ui_section_8dace5c1838a6210118ae480ceaad310</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 17:24:09</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="IT Dept View" name="IT_Dept_View">01aca5c1838a6210118ae480ceaad35e</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

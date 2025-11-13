@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>to</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>script 2</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+    var leave_category = g_form.getValue('leave_category');
+    var from = g_form.getValue('from');
+    var to = g_form.getValue('to');
+    var leaves_available = parseInt(g_form.getValue('leaves_available')) || -1;
+
+    // --- Always reset first when category changes ---
+    if (leave_category !== "sick_leave" && leave_category !== "general_leave") {
+        // g_form.clearMessages();
+        // g_form.setReadOnly('from', false);
+        // g_form.setReadOnly('to', false);
+        // g_form.setReadOnly('reason', false);
+        // g_form.setReadOnly('upload_medical_docs', false);
+        // return; // no further restriction needed
+    }
+
+    // ---- normal logic below ----
+    if (!from || !to) return;
+
+    var fromDate = new Date(from);
+    var toDate = new Date(to);
+    var appliedDays = Math.floor((toDate - fromDate) / (1000 * 60 * 60 * 24)) + 1;
+    if (leave_category === "sick_leave" && leave_category === "general_leave") {
+        if (appliedDays > leaves_available) {
+            g_form.addErrorMessage("You are applying for " + appliedDays + " days, but only " + leaves_available + " are available.");
+            g_form.setReadOnly('from', true);
+            g_form.setReadOnly('to', true);
+            g_form.setReadOnly('reason', true);
+            g_form.setReadOnly('upload_medical_docs', true);
+
+        }
+    }
+
+    g_form.clearMessages();
+    g_form.setReadOnly('from', false);
+    g_form.setReadOnly('to', false);
+    g_form.setReadOnly('reason', false);
+    g_form.setReadOnly('upload_medical_docs', false);
+
+}
+
+//Type appropriate comment here, and begin script below]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-10 17:08:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>174733f683853210118ae480ceaad3b0</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name>script 2</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name>sys_script_client_174733f683853210118ae480ceaad3b0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-10 18:15:15</sys_updated_on>
+        <table>x_1638726_eportal_apply_attendance</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

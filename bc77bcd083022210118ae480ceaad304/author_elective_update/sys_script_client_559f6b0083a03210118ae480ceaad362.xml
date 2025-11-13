@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>false</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>category</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Priority Visible&amp;Mandatory</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    // if (isLoading || newValue === '') {
+    //     return;
+    // }
+
+    //    //Type appropriate comment here, and begin script below
+    //    g_form.setMandatory('priority',false);
+    // 	g_form.setVisible('priority',false);
+    //    if(newValue==='Network'){
+    // 	g_form.setMandatory('priority',true);
+    // 	g_form.setVisible('priority',true);
+    var val = isLoading ? g_form.getValue('category') : newValue;
+
+    if (val === 'Network') {
+        g_form.setMandatory('priority', true);
+        g_form.setVisible('priority', true);
+    } else {
+        g_form.setMandatory('priority', false);
+        g_form.setVisible('priority', false);
+    }
+
+}
+]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 07:02:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>559f6b0083a03210118ae480ceaad362</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_name>Priority Visible&amp;Mandatory</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name>sys_script_client_559f6b0083a03210118ae480ceaad362</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 07:58:46</sys_updated_on>
+        <table>incident</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</application>
+        <file_path/>
+        <instance_id>568f29891bea315852a243f4bd4bcb97</instance_id>
+        <instance_name>dev211618</instance_name>
+        <name>sys_script_client_559f6b0083a03210118ae480ceaad362</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;false&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;category&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Priority Visible&amp;amp;Mandatory&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    // if (isLoading || newValue === '') {
+    //     return;
+    // }
+
+    //    //Type appropriate comment here, and begin script below
+    //    g_form.setMandatory('priority',false);
+    // 	g_form.setVisible('priority',false);
+    //    if(newValue==='Network'){
+    // 	g_form.setMandatory('priority',true);
+    // 	g_form.setVisible('priority',true);
+    var val = isLoading ? g_form.getValue('category') : newValue;
+
+    if (val === 'Network') {
+        g_form.setMandatory('priority', true);
+        g_form.setVisible('priority', true);
+    } else {
+        g_form.setMandatory('priority', false);
+        g_form.setVisible('priority', false);
+    }
+
+}
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-08 07:02:31&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;559f6b0083a03210118ae480ceaad362&lt;/sys_id&gt;&lt;sys_mod_count&gt;10&lt;/sys_mod_count&gt;&lt;sys_name&gt;Priority Visible&amp;amp;Mandatory&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Employee Portal" source="x_1638726_eportal"&gt;bc77bcd083022210118ae480ceaad304&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Employee Portal"&gt;bc77bcd083022210118ae480ceaad304&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_559f6b0083a03210118ae480ceaad362&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-08 07:58:46&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1637167046</payload_hash>
+        <record_name>Priority Visible&amp;Mandatory</record_name>
+        <reverted_from/>
+        <source>f477bcd083022210118ae480ceaad309</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-08 07:58:46</sys_created_on>
+        <sys_id>ec3d3f8083e03210118ae480ceaad395</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199c2d4707d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-08 07:58:46</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>a43d3f809ce03210143167ee9ce08695</update_guid>
+        <update_guid_history>a43d3f809ce03210143167ee9ce08695:1637167046,aa65b70813a0321004a5e4b555151079:12436531,74353384f5a03210779f7cd1e9c5388f:303707678,d8b37704fca03210c3e703e7fdabc7ad:-1630945877,2012730463a032103c11bf767c445d89:566578651,01b1bbc0c3a032104f8b19596dfc30eb:-200304504,75517380f4a032106343d1e096715325:399894783,4901fb8032a03210c860fbeb89a6492c:154740007,70e037803ba03210ef3a47d23436e893:1760415068,d5b0ff4029a032103b43fe0519773a0e:-442639833,a850f70078a03210b8d8abb68135400b:1764397456</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-03 15:11:40</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>2fedbfd3f170489d8d753b9dbabd3809</sys_id>
+        <sys_metadata>559f6b0083a03210118ae480ceaad362</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Priority Visible&amp;Mandatory</sys_name>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_parent display_value="Incident">09bb56ca68b0221008dd73179b41134c</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_scope_delete display_value="">e0aa93698d4e40d487d1f4feca918f44</sys_scope_delete>
+        <sys_update_name>sys_script_client_559f6b0083a03210118ae480ceaad362</sys_update_name>
+        <sys_update_version display_value="sys_script_client_559f6b0083a03210118ae480ceaad362">ec3d3f8083e03210118ae480ceaad395</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-03 15:11:40</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

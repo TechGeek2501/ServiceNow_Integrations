@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="0902095083422210118ae480ceaad38c" extends="sys_import_set_row" label="tvarana employee data" max_length="40" name="x_1638726_eportal_tvarana_employee_data" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Job title" label="Job title" max_length="40" name="u_job_title" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Phone 1" label="Phone 1" max_length="40" name="u_phone_1" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Work email" label="Work email" max_length="40" name="u_work_email" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Last name" label="Last name" max_length="40" name="u_last_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Country" label="Country" max_length="40" name="u_country" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=ï»¿First name" label="ï»¿First name" max_length="40" name="u_rplcd_n_ascii_1156200059" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Departments" label="Departments" max_length="40" name="u_departments" type="string"/>
+    </element>
+</database>
