@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="leave_category" table="x_1638726_eportal_apply_attendance" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>leave_category</element>
+            <name>x_1638726_eportal_apply_attendance</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 17:01:34</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>leave_category</sys_name>
+            <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+            <sys_update_name>sys_choice_x_1638726_eportal_apply_attendance_leave_category</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 17:01:34</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>leave_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Work From Home</label>
+            <language>en</language>
+            <name>x_1638726_eportal_apply_attendance</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 17:01:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 17:01:34</sys_updated_on>
+            <value>work_from_home</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>leave_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Work From Office</label>
+            <language>en</language>
+            <name>x_1638726_eportal_apply_attendance</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 17:01:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 17:01:35</sys_updated_on>
+            <value>work_from_office</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>leave_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Comp-Off</label>
+            <language>en</language>
+            <name>x_1638726_eportal_apply_attendance</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 17:01:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 17:01:35</sys_updated_on>
+            <value>comp_off</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>leave_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Sick Leave</label>
+            <language>en</language>
+            <name>x_1638726_eportal_apply_attendance</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 17:01:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 17:01:35</sys_updated_on>
+            <value>sick_leave</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>leave_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>General Leave</label>
+            <language>en</language>
+            <name>x_1638726_eportal_apply_attendance</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 17:01:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 17:01:35</sys_updated_on>
+            <value>general_leave</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>leave_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Maternity Leave</label>
+            <language>en</language>
+            <name>x_1638726_eportal_apply_attendance</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 17:01:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 17:01:35</sys_updated_on>
+            <value>maternity_leave</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>leave_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>On Duty travel</label>
+            <language>en</language>
+            <name>x_1638726_eportal_apply_attendance</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 17:01:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 17:01:35</sys_updated_on>
+            <value>on_duty_travel</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

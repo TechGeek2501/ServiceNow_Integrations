@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>Gets  balance leaves from leave balance table</description>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>FetchLeave</name>
+        <order/>
+        <script><![CDATA[function onLoad() {
+    var employee = 789326e8838a6210118ae480ceaad3c6; // reference field value (sys_id)
+
+    var ga = new GlideAjax('BalanceLeaves');
+    ga.addParam('sysparm_name', 'GetLeaves');
+    ga.addParam('sysparm_employee', employee); // ]]>👈<![CDATA[ pass employee id to script include
+
+    ga.getXMLAnswer(function(response) {
+        if (response) {
+            g_form.setValue('leaves_available', response);
+        } else {
+            g_form.setValue('leaves_available', 'unable to fetch');
+        }
+    });
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-31 14:22:00</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4850776f837c7210118ae480ceaad3f9</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_name>FetchLeave</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name>sys_script_client_4850776f837c7210118ae480ceaad3f9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-31 19:06:33</sys_updated_on>
+        <table>x_1638726_eportal_apply_attendance</table>
+        <type>onLoad</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</application>
+        <file_path/>
+        <instance_id>568f29891bea315852a243f4bd4bcb97</instance_id>
+        <instance_name>dev211618</instance_name>
+        <name>sys_script_client_4850776f837c7210118ae480ceaad3f9</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description&gt;Gets  balance leaves from leave balance table&lt;/description&gt;&lt;field/&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;FetchLeave&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onLoad() {
+    var employee = 789326e8838a6210118ae480ceaad3c6; // reference field value (sys_id)
+
+    var ga = new GlideAjax('BalanceLeaves');
+    ga.addParam('sysparm_name', 'GetLeaves');
+    ga.addParam('sysparm_employee', employee); // ]]&gt;👈&lt;![CDATA[ pass employee id to script include
+
+    ga.getXMLAnswer(function(response) {
+        if (response) {
+            g_form.setValue('leaves_available', response);
+        } else {
+            g_form.setValue('leaves_available', 'unable to fetch');
+        }
+    });
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-31 14:22:00&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;4850776f837c7210118ae480ceaad3f9&lt;/sys_id&gt;&lt;sys_mod_count&gt;10&lt;/sys_mod_count&gt;&lt;sys_name&gt;FetchLeave&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Employee Portal" source="x_1638726_eportal"&gt;bc77bcd083022210118ae480ceaad304&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Employee Portal"&gt;bc77bcd083022210118ae480ceaad304&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_4850776f837c7210118ae480ceaad3f9&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-31 19:06:33&lt;/sys_updated_on&gt;&lt;table&gt;x_1638726_eportal_apply_attendance&lt;/table&gt;&lt;type&gt;onLoad&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1833829185</payload_hash>
+        <record_name>FetchLeave</record_name>
+        <reverted_from/>
+        <source>f477bcd083022210118ae480ceaad309</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-31 19:06:33</sys_created_on>
+        <sys_id>369230f383f0b210118ae480ceaad3b3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a3baa161d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-31 19:06:33</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>fa9230f317f0b21016ec2a43fdb91ab2</update_guid>
+        <update_guid_history>fa9230f317f0b21016ec2a43fdb91ab2:-1833829185,1462b0b37cf0b210eb4eb4cf2cb7286c:1688444280,c70fe4bf69b0b2108c4d95feabf99cc4:-1710286932,d93ea83feeb0b210af82f2e4e01d8fbf:-1671433429,918924f7adb0b21045c8e1bec50cbf24:-807939091,cd31e03f1d70b210e10617219c8fc752:1446216322,e812c837fcfc72105f5217bde86b9084:-101716729,091ebbefcbbc7210f3bd7a8ae9661021:-1831977288,a6fdff2fcabc7210ed5bf9cff2aeeca7:-1558106037,90adf7ab5cbc7210df39f1ed12a52b48:493793387,a6713b2bb07c721066738b76da3ac6d1:-727787947</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-03 06:44:34</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>0b638e696bab44928a22302a7db10ba9</sys_id>
+        <sys_metadata>4850776f837c7210118ae480ceaad3f9</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FetchLeave</sys_name>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_parent display_value="Apply Attendance">8f102c4f83c6e210118ae480ceaad36c</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_scope_delete display_value="">e0aa93698d4e40d487d1f4feca918f44</sys_scope_delete>
+        <sys_update_name>sys_script_client_4850776f837c7210118ae480ceaad3f9</sys_update_name>
+        <sys_update_version display_value="sys_script_client_4850776f837c7210118ae480ceaad3f9">369230f383f0b210118ae480ceaad3b3</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-03 06:44:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

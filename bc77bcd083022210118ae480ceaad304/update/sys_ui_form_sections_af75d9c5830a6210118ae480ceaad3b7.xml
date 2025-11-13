@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="af75d9c5830a6210118ae480ceaad3b7" sys_domain="global" table="x_1638726_eportal_employee_profile" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 15:43:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2f751909830a6210118ae480ceaad329</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1638726_eportal_employee_profile" name="x_1638726_eportal_employee_profile" sys_domain="global" view="Default view">af75d9c5830a6210118ae480ceaad3b7</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1638726_eportal_employee_profile" sys_domain="global" view="Default view">e2893c9483022210118ae480ceaad375</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 15:43:01</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 15:56:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9498d10d830a6210118ae480ceaad302</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1638726_eportal_employee_profile" name="x_1638726_eportal_employee_profile" sys_domain="global" view="Default view">af75d9c5830a6210118ae480ceaad3b7</sys_ui_form>
+            <sys_ui_section caption="HR" display_value="HR" name="x_1638726_eportal_employee_profile" sys_domain="global" view="Default view">0898910d830a6210118ae480ceaad3c8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 15:56:26</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 15:56:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5c98d10d830a6210118ae480ceaad305</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1638726_eportal_employee_profile" name="x_1638726_eportal_employee_profile" sys_domain="global" view="Default view">af75d9c5830a6210118ae480ceaad3b7</sys_ui_form>
+            <sys_ui_section caption="Payroll" display_value="Payroll" name="x_1638726_eportal_employee_profile" sys_domain="global" view="Default view">4498910d830a6210118ae480ceaad3c9</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 15:56:26</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 15:56:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1898d10d830a6210118ae480ceaad309</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1638726_eportal_employee_profile" name="x_1638726_eportal_employee_profile" sys_domain="global" view="Default view">af75d9c5830a6210118ae480ceaad3b7</sys_ui_form>
+            <sys_ui_section caption="IT" display_value="IT" name="x_1638726_eportal_employee_profile" sys_domain="global" view="Default view">8098910d830a6210118ae480ceaad3ca</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 15:56:26</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1638726_eportal_employee_profile</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-08 15:43:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>af75d9c5830a6210118ae480ceaad3b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1638726_eportal_employee_profile</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+            <sys_update_name>sys_ui_form_sections_af75d9c5830a6210118ae480ceaad3b7</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-08 15:43:01</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

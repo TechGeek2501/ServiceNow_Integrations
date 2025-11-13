@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>false</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>upload_medical_docs</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Show Attachmnet Icon</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+   if(g_form.getValue('leave_category'=='sick_leave') && newValue==true){
+		g_form.disableAttachments();
+   }
+   else{
+
+	g_form.enableAttachments();
+   }
+
+    //Type appropriate comment here, and begin script below
+
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-17 06:55:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>94b275bb834ae610118ae480ceaad37c</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Show Attachmnet Icon</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name>sys_script_client_94b275bb834ae610118ae480ceaad37c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-17 07:30:01</sys_updated_on>
+        <table>x_1638726_eportal_apply_attendance</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</application>
+        <file_path/>
+        <instance_id>568f29891bea315852a243f4bd4bcb97</instance_id>
+        <instance_name>dev211618</instance_name>
+        <name>sys_script_client_94b275bb834ae610118ae480ceaad37c</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;false&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;upload_medical_docs&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Show Attachmnet Icon&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+   if(g_form.getValue('leave_category'=='sick_leave') &amp;&amp; newValue==true){
+		g_form.disableAttachments();
+   }
+   else{
+
+	g_form.enableAttachments();
+   }
+
+    //Type appropriate comment here, and begin script below
+
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-06-17 06:55:15&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;94b275bb834ae610118ae480ceaad37c&lt;/sys_id&gt;&lt;sys_mod_count&gt;7&lt;/sys_mod_count&gt;&lt;sys_name&gt;Show Attachmnet Icon&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Employee Portal" source="x_1638726_eportal"&gt;bc77bcd083022210118ae480ceaad304&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Employee Portal"&gt;bc77bcd083022210118ae480ceaad304&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_94b275bb834ae610118ae480ceaad37c&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-06-17 07:30:01&lt;/sys_updated_on&gt;&lt;table&gt;x_1638726_eportal_apply_attendance&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>892209247</payload_hash>
+        <record_name>Show Attachmnet Icon</record_name>
+        <reverted_from/>
+        <source>f477bcd083022210118ae480ceaad309</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-17 07:30:01</sys_created_on>
+        <sys_id>a9fa3d37838ae610118ae480ceaad336</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1977ccb81c90000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-17 07:30:01</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>61fa3d37d68ae610c97ea4be71efe736</update_guid>
+        <update_guid_history>61fa3d37d68ae610c97ea4be71efe736:892209247,35caf537078ae6102dfdd8484dbdb1fe:1397009292,1f2afdb3148ae610824c14e11e5c9244:1880017771,df79bdb3168ae610c2471adea7219215:1107897543,34f639f7d44ae61009a257863f3cf039:-280918649,2046bdbb6c4ae6107e426cf532f1ef79:-450514645,77037537d64ae6100c250ad1c874e5d5:1145970551,d00375bb7d4ae610d4dbbcf9ecba1987:-515812536</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-03 15:12:20</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>58385fe3715f442c99b5e494385a6544</sys_id>
+        <sys_metadata>94b275bb834ae610118ae480ceaad37c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Show Attachmnet Icon</sys_name>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_parent display_value="Apply Attendance">8f102c4f83c6e210118ae480ceaad36c</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_scope_delete display_value="">e0aa93698d4e40d487d1f4feca918f44</sys_scope_delete>
+        <sys_update_name>sys_script_client_94b275bb834ae610118ae480ceaad37c</sys_update_name>
+        <sys_update_version display_value="sys_script_client_94b275bb834ae610118ae480ceaad37c">a9fa3d37838ae610118ae480ceaad336</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-03 15:12:20</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

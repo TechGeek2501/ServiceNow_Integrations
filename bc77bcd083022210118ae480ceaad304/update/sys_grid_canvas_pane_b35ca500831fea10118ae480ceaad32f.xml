@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_grid_canvas_pane">
+    <sys_grid_canvas_pane action="INSERT_OR_UPDATE">
+        <grid_canvas display_value="New Tab 1">78fbadcc83dbea10118ae480ceaad3a7</grid_canvas>
+        <height>10</height>
+        <portal_widget display_value="Created 06-08-2025 06.07.32 PM">f35ca500831fea10118ae480ceaad32c</portal_widget>
+        <posx>0</posx>
+        <posy>0</posy>
+        <sys_class_name>sys_grid_canvas_pane</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-06 18:07:32</sys_created_on>
+        <sys_id>b35ca500831fea10118ae480ceaad32f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>78fbadcc83dbea10118ae480ceaad3a7</sys_name>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name>sys_grid_canvas_pane_b35ca500831fea10118ae480ceaad32f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-06 18:07:32</sys_updated_on>
+        <width>12</width>
+    </sys_grid_canvas_pane>
+</record_update>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>leave_category</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Restrict Leave apply</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    var leave_category = g_form.getValue('leave_category');
+
+    var leaves_available = parseInt(g_form.getValue('leaves_available')) || 0;
+
+    if (leave_category === "sick_leave" || leave_category === "general_leave") {
+        if (leaves_available < 0) {
+            g_form.setMandatory('from', false);
+            g_form.setMandatory('to', false);
+            g_form.setMandatory('reason', false);
+            g_form.addInfoMessage("Leaves Not Available!");
+            g_form.setReadOnly('from', true);
+            g_form.setReadOnly('to', true);
+            g_form.setReadOnly('reason', true);
+            g_form.setReadOnly('upload_medical_docs', true);
+        } else {
+            g_form.clearMessages();
+            g_form.setReadOnly('from', false);
+            g_form.setReadOnly('to', false);
+            g_form.setReadOnly('reason', false);
+            g_form.setReadOnly('upload_medical_docs', false);
+        }
+    } else {
+        g_form.clearMessages();
+        g_form.setMandatory('from', true);
+        g_form.setMandatory('to', true);
+        g_form.setMandatory('reason', true);
+        g_form.setReadOnly('from', false);
+        g_form.setReadOnly('to', false);
+        g_form.setReadOnly('reason', false);
+        g_form.setReadOnly('upload_medical_docs', false);
+
+    }
+
+    //Type appropriate comment here, and begin script below
+
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-10 13:26:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>42d0c7f283813210118ae480ceaad3b1</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_name>Restrict Leave apply</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Portal" source="x_1638726_eportal">bc77bcd083022210118ae480ceaad304</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Portal">bc77bcd083022210118ae480ceaad304</sys_scope>
+        <sys_update_name>sys_script_client_42d0c7f283813210118ae480ceaad3b1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-10 18:03:21</sys_updated_on>
+        <table>x_1638726_eportal_apply_attendance</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

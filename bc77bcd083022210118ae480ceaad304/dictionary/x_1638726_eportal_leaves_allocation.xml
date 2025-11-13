@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="06767ac483926a10118ae480ceaad3a8" label="Leaves Allocation" max_length="40" name="x_1638726_eportal_leaves_allocation" type="collection">
+        <element label="Total SL" max_length="40" name="total_sl" type="integer"/>
+        <element calculation="(function calculatedFieldValue(current) {&#13;&#10;&#13;&#10;&#9;// Add your code here&#13;&#10;&#9;return parseInt(current.total_sl || 0, 10) - parseInt(current.sl_used || 0, 10);;  // return the calculated value&#13;&#10;&#13;&#10;})(current);" label="SL Balance" max_length="40" name="sl_balance" type="integer" virtual="true"/>
+        <element label="Last Accrual Date" max_length="40" name="last_accrual_date" type="glide_date"/>
+        <element label="GL Used" max_length="40" name="gl_used" type="integer"/>
+        <element label="Total GL" max_length="40" name="total_gl" type="integer"/>
+        <element label="SL Used" max_length="40" name="sl_used" type="integer"/>
+        <element label="Employee Name" max_length="32" name="employee_name" reference="sys_user" type="reference"/>
+        <element calculation="(function calculatedFieldValue(current) {&#13;&#10;&#13;&#10;&#9;// Add your code here&#13;&#10;&#9;return parseInt(current.total_gl || 0, 10) - parseInt(current.gl_used || 0, 10);&#13;&#10;  // return the calculated value&#13;&#10;&#13;&#10;})(current);" label="GL Balanace" max_length="40" name="gl_balanace" type="integer" virtual="true"/>
+        <index name="index">
+            <element name="employee_name"/>
+        </index>
+    </element>
+</database>
